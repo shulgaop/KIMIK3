@@ -101,6 +101,44 @@ class TestDeeplinks(unittest.TestCase):
         self.assertEqual(вылеты, {dt.date(2027, 8, 31), dt.date(2027, 9, 1)})
 
 
+class TestSchengenFilter(unittest.TestCase):
+    """Опция Шенген: без визы пункты ЕС исключаются из конфигурации."""
+
+    YAML = """
+дом: {{город: Минск, iata: MSQ}}
+направление: {{город: Токио, iata: TYO}}
+окно_прилёта: {{от: 2027-09-01, до: 2027-09-02}}
+окно_возврата: {{от: 2027-09-10, до: 2027-09-12}}
+шенген_допустим: {шенген}
+пункты_вылета:
+  - {{iata: MSQ, город: Минск}}
+  - {{iata: MOW, город: Москва}}
+  - {{iata: VNO, город: Вильнюс, шенген: true}}
+"""
+
+    def _загрузить(self, шенген: bool):
+        from tickets.config import загрузить
+        with tempfile.TemporaryDirectory() as tmp:
+            корень = Path(tmp)
+            (корень / "config").mkdir()
+            текст = self.YAML.format(шенген=str(шенген).lower())
+            (корень / "config" / "tickets.yaml").write_text(текст,
+                                                            encoding="utf-8")
+            return загрузить(корень)
+
+    def test_без_визы_шенген_исключён(self):
+        конфиг = self._загрузить(шенген=False)
+        iata = {п.iata for п in конфиг.пункты_вылета}
+        self.assertEqual(iata, {"MSQ", "MOW"})
+        self.assertFalse(конфиг.шенген_допустим)
+
+    def test_с_визой_шенген_на_месте(self):
+        конфиг = self._загрузить(шенген=True)
+        iata = {п.iata for п in конфиг.пункты_вылета}
+        self.assertEqual(iata, {"MSQ", "MOW", "VNO"})
+        self.assertTrue(конфиг.шенген_допустим)
+
+
 class TestStorage(unittest.TestCase):
     """История цен: запись, чтение, минимумы."""
 
