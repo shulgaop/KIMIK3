@@ -1,0 +1,51 @@
+{
+  "_комментарий": "Японские фразы дня для гидов. Ромадзи — ориентировочное произношение; показывайте собеседнику японский текст. Источник формулировок: стандартные вежливые формы (desu/masu), специфика объектов — из Гид.md маршрута (проверка 2026-11-29).",
+  "1": [
+    {"ru": "Где автобус на 5-ю станцию Фудзи?", "jp": "富士山五合目行きのバスはどこですか。", "rom": "Fujisan gogōme-yuki no basu wa doko desu ka"},
+    {"ru": "Где вокзал Синдзюку?", "jp": "新宿駅はどこですか。", "rom": "Shinjuku-eki wa doko desu ka"},
+    {"ru": "Сколько это стоит?", "jp": "いくらですか。", "rom": "Ikura desu ka"},
+    {"ru": "Помогите, пожалуйста.", "jp": "助けてください。", "rom": "Tasukete kudasai"}
+  ],
+  "2": [
+    {"ru": "Где вход на тропу Ёсида?", "jp": "吉田口の登山道はどこですか。", "rom": "Yoshidaguchi no tōzandō wa doko desu ka"},
+    {"ru": "У меня бронь в хижине.", "jp": "山小屋を予約しています。", "rom": "Yamagoya o yoyaku shite imasu"},
+    {"ru": "Включены ужин и завтрак?", "jp": "夕食と朝食は含まれていますか。", "rom": "Yūshoku to chōshoku wa fukumarete imasu ka"},
+    {"ru": "Можно набрать воды?", "jp": "水を入れてもいいですか。", "rom": "Mizu o irete mo ii desu ka"},
+    {"ru": "Мне плохо (высотная болезнь).", "jp": "気分が悪いです。", "rom": "Kibun ga warui desu"}
+  ],
+  "3": [
+    {"ru": "Где автобус вниз, в Кавагутико?", "jp": "河口湖行きのバスはどこですか。", "rom": "Kawaguchiko-yuki no basu wa doko desu ka"},
+    {"ru": "Где поезд на Киото?", "jp": "京都行きの電車はどこですか。", "rom": "Kyōto-yuki no densha wa doko desu ka"},
+    {"ru": "Когда следующий рейс?", "jp": "次は何時ですか。", "rom": "Tsugi wa nan-ji desu ka"}
+  ],
+  "4": [
+    {"ru": "Где вокзал Киото?", "jp": "京都駅はどこですか。", "rom": "Kyōto-eki wa doko desu ka"},
+    {"ru": "Когда экспресс «Куросио»?", "jp": "特急くろしおは何時ですか。", "rom": "Tokkyū Kuroshio wa nan-ji desu ka"},
+    {"ru": "Один билет до Кии-Танабэ.", "jp": "紀伊田辺まで一枚お願いします。", "rom": "Kii-Tanabe made ichi-mai onegai shimasu"}
+  ],
+  "5": [
+    {"ru": "Где начало тропы Накахэти?", "jp": "中辺路の入口はどこですか。", "rom": "Nakahechi no iriguchi wa doko desu ka"},
+    {"ru": "Где наш бенто (заказанный)?", "jp": "予約した弁当はどこですか。", "rom": "Yoyaku shita bentō wa doko desu ka"},
+    {"ru": "Воду, пожалуйста.", "jp": "水をください。", "rom": "Mizu o kudasai"},
+    {"ru": "Где туалет?", "jp": "トイレはどこですか。", "rom": "Toire wa doko desu ka"},
+    {"ru": "Где автобус до Цугизакуры?", "jp": "継桜行きのバスはどこですか。", "rom": "Tsugizakura-yuki no basu wa doko desu ka"}
+  ],
+  "6": [
+    {"ru": "Где святилище Хонгу?", "jp": "熊野本宮大社はどこですか。", "rom": "Kumano Hongū Taisha wa doko desu ka"},
+    {"ru": "Штамп паломника (госюин), пожалуйста.", "jp": "御朱印をお願いします。", "rom": "Goshuin o onegai shimasu"},
+    {"ru": "Где автобус до Юноминэ?", "jp": "湯の峰行きのバスはどこですか。", "rom": "Yunomine-yuki no basu wa doko desu ka"}
+  ],
+  "7": [
+    {"ru": "Где вход на тропу от Укэгавы?", "jp": "請川の登山口はどこですか。", "rom": "Ukegawa no tōzanguchi wa doko desu ka"},
+    {"ru": "Где автобус до Кацууры?", "jp": "勝浦行きのバスはどこですか。", "rom": "Katsuura-yuki no basu wa doko desu ka"}
+  ],
+  "8": [
+    {"ru": "Где святилище Кумано Нати?", "jp": "熊野那智大社はどこですか。", "rom": "Kumano Nachi Taisha wa doko desu ka"},
+    {"ru": "Где водопад Нати?", "jp": "那智の滝はどこですか。", "rom": "Nachi no taki wa doko desu ka"},
+    {"ru": "Где автобус до Сингу?", "jp": "新宮行きのバスはどこですか。", "rom": "Shingū-yuki no basu wa doko desu ka"}
+  ],
+  "9": [
+    {"ru": "Где поезд в аэропорт Кансай?", "jp": "関西空港行きの電車はどこですか。", "rom": "Kansai-kūkō-yuki no densha wa doko desu ka"},
+    {"ru": "Где стойка регистрации?", "jp": "チェックインカウンターはどこですか。", "rom": "Chekku-in kauntā wa doko desu ka"}
+  ]
+}

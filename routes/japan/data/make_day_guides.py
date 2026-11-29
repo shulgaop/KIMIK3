@@ -119,12 +119,24 @@ def render_day(cfg):
         lines.append("")
         lines += section["body"] + [""]
 
+    if cfg.get("_phrases"):
+        lines += ["## Японские фразы дня", ""]
+        lines.append("Произношение — ориентир; покажите собеседнику японский "
+                     "текст, его прочтут без проблем.")
+        lines += ["", "| Фраза | По-японски | Как читается |",
+                  "|---|---|---|"]
+        for ф in cfg["_phrases"]:
+            lines.append(f"| {ф['ru']} | **{ф['jp']}** | {ф['rom']} |")
+        lines.append("")
+
     lines += ["---", f"*{cfg['footer']}*"]
     return "\n".join(lines) + "\n", report
 
 
 def main():
     cfg = json.loads(CONFIG.read_text(encoding="utf-8"))
+    phrases = json.loads((CONFIG.parent / "phrases.json").read_text(
+        encoding="utf-8"))
     only = {int(a) for a in sys.argv[1:]} or {int(k) for k in cfg.keys()}
     reports = {}
     for day_s in sorted(cfg, key=int):
@@ -132,6 +144,7 @@ def main():
         if day not in only:
             continue
         dc = cfg[day_s]
+        dc["_phrases"] = phrases.get(day_s)
         if dc.get("points_file"):
             dc["points_data"] = json.loads(
                 (DATA / dc["points_file"]).read_text(encoding="utf-8"))

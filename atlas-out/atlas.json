@@ -2145,9 +2145,9 @@
   {
    "path": "routes/japan/CONTEXT.md",
    "ext": ".md",
-   "size": 18156,
-   "sha1": "938b7c0ed89f6e643eb7ec0a3d922912b26c3662",
-   "mtime": 1795952825,
+   "size": 18577,
+   "sha1": "9de1b7a75c27f261c380915cff7ef940dca592b0",
+   "mtime": 1795955863,
    "outline": {
     "headings": [
      "CONTEXT.md — маршрут «Япония» (единственный операционный снимок)",
@@ -2158,7 +2158,7 @@
      "Ссылки",
      "Замечания"
     ],
-    "lines": 203,
+    "lines": 207,
     "snippet": "Обновлён: 2026-11-24. Поддерживается по `routes/japan/AGENTS.md` §13."
    },
    "keywords": [
@@ -2167,10 +2167,10 @@
     "routes",
     "japan",
     "github",
+    "json",
     "make_site",
     "mp3",
     "generated",
-    "json",
     "route_app"
    ],
    "part_numbers": [
@@ -2558,6 +2558,13 @@
    "size": 35133,
    "sha1": "2df74c2e60e34ff2634bd52ed4c1b3b225bc2b22",
    "mtime": 1795390131
+  },
+  {
+   "path": "routes/japan/config/phrases.json",
+   "ext": ".json",
+   "size": 5032,
+   "sha1": "c6ee32580b9f9a9611430896f0f7b18d132a2128",
+   "mtime": 1795955693
   },
   {
    "path": "routes/japan/config/route.yaml",
@@ -2954,9 +2961,9 @@
   {
    "path": "routes/japan/data/make_day_guides.py",
    "ext": ".py",
-   "size": 7445,
-   "sha1": "232d082ac5f25d372de819c72fee7add1792e71c",
-   "mtime": 1795384110,
+   "size": 8144,
+   "sha1": "97bd896a98707f218c87e597306f16a354d5fb38",
+   "mtime": 1795955726,
    "outline": {
     "symbols": [
      "track_stats",
@@ -2966,17 +2973,17 @@
      "render_day",
      "main"
     ],
-    "lines": 163
+    "lines": 176
    },
    "keywords": [
     "cfg",
-    "trkpts",
     "lines",
-    "dist",
+    "trkpts",
     "get",
+    "dist",
+    "append",
     "json",
     "gain",
-    "append",
     "gpx",
     "loss"
    ],
@@ -3517,25 +3524,25 @@
   {
    "path": "routes/japan/generated/slice-day1/выходные/Гид.html",
    "ext": ".html",
-   "size": 11378,
-   "sha1": "2d6c18bea3e3a55c7b2fadb169179c18a615a67c",
-   "mtime": 1795952643,
+   "size": 13103,
+   "sha1": "81816e6dde44a3e3deb603e85aa210abc38787b2",
+   "mtime": 1795955758,
    "outline": {
     "headings": [],
-    "lines": 156,
+    "lines": 189,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
-    "var",
     "strong",
+    "var",
     "padding",
     "nav",
     "display",
     "code",
+    "class",
     "background",
     "color",
-    "margin",
-    "font-size"
+    "margin"
    ],
    "part_numbers": [
     "M10",
@@ -3548,28 +3555,29 @@
   {
    "path": "routes/japan/generated/slice-day1/выходные/Гид.md",
    "ext": ".md",
-   "size": 3218,
-   "sha1": "ccdd7b3d7130af81624e3d8c4fd1cb5e350ff493",
-   "mtime": 1795546772,
+   "size": 3965,
+   "sha1": "f9245e04d767a2f318d0ded582acd556400157f9",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 1 · Токио · прилёт",
      "Прилёт и трансфер",
      "Вечер",
      "Запасные сценарии",
-     "Что сделать заранее (до вылета)"
+     "Что сделать заранее (до вылета)",
+     "Японские фразы дня"
     ],
-    "lines": 38,
+    "lines": 49,
     "snippet": "**Дата:** четверг, 2 сентября 2027 · **Формат:** перелёт, городская логистика"
    },
    "keywords": [
     "синдзюку",
     "ожидается",
     "автобус",
+    "фудзи",
     "s-028",
     "токио",
     "прилёт",
-    "фудзи",
     "busta",
     "shinjuku",
     "бронь"
@@ -3586,7 +3594,7 @@
    "ext": ".json",
    "size": 1813,
    "sha1": "8b027bb7bb6f31e71ff5e3dd8023f809efce76cb",
-   "mtime": 1795546772
+   "mtime": 1795955758
   },
   {
    "path": "routes/japan/generated/slice-day2/входные/texts.json",
@@ -3600,17 +3608,17 @@
    "ext": ".gpx",
    "size": 28508,
    "sha1": "25db15b234674a8898086af57c12640430516c44",
-   "mtime": 1795546772
+   "mtime": 1795955758
   },
   {
    "path": "routes/japan/generated/slice-day2/выходные/Гид.html",
    "ext": ".html",
-   "size": 34244,
-   "sha1": "fb8ac384350c2de1854a6a669872f6dc96e87b90",
-   "mtime": 1795952643,
+   "size": 36478,
+   "sha1": "950ced26321e182af368163fc6f3ddc1abaaefec",
+   "mtime": 1795955759,
    "outline": {
     "headings": [],
-    "lines": 279,
+    "lines": 317,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
@@ -3645,9 +3653,9 @@
   {
    "path": "routes/japan/generated/slice-day2/выходные/Гид.md",
    "ext": ".md",
-   "size": 6712,
-   "sha1": "7a7693b3d6b6f19a0f6c489b74c6fdb0601163ef",
-   "mtime": 1795546772,
+   "size": 7633,
+   "sha1": "b4d8fc5173dd4c510323c140165dbf74a156f31c",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 2 · Фудзи · 5-я станция → хижина 8-й станции",
@@ -3656,9 +3664,10 @@
      "Вечер в хижине",
      "Аудиогид дня",
      "Запасные сценарии",
-     "Что взять с утра"
+     "Что взять с утра",
+     "Японские фразы дня"
     ],
-    "lines": 70,
+    "lines": 82,
     "snippet": "> Подъём по тропе Yoshida с ночёвкой в хижине: классика восхождения (D-006). Рассвет — завтра."
    },
    "keywords": [
@@ -3668,10 +3677,10 @@
     "тропе",
     "подъём",
     "хижины",
+    "дня",
     "фудзи",
     "хижина",
-    "s-029",
-    "дня"
+    "s-029"
    ],
    "part_numbers": [
     "D-006",
@@ -3711,25 +3720,25 @@
   {
    "path": "routes/japan/generated/slice-day3/выходные/Гид.html",
    "ext": ".html",
-   "size": 11583,
-   "sha1": "06024ab5759fbbddcb65c112793b11b33bc3fbe6",
-   "mtime": 1795952643,
+   "size": 13641,
+   "sha1": "c1d6536514de8fcf4ba1ec86d5ecf2460940d846",
+   "mtime": 1795955759,
    "outline": {
     "headings": [],
-    "lines": 158,
+    "lines": 186,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
     "var",
+    "strong",
     "padding",
     "nav",
     "display",
+    "class",
+    "width",
     "background",
     "color",
-    "margin",
-    "strong",
-    "font-size",
-    "rem"
+    "margin"
    ],
    "part_numbers": [
     "M10",
@@ -3745,27 +3754,28 @@
   {
    "path": "routes/japan/generated/slice-day3/выходные/Гид.md",
    "ext": ".md",
-   "size": 3555,
-   "sha1": "08f92c162ae7efde16492fdea82830e4c6e55928",
-   "mtime": 1795546772,
+   "size": 4229,
+   "sha1": "8e1ded3860eda854a7e6c215e48c9df07324aa1c",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 3 · Фудзи · рассвет и спуск → Киото",
      "Утро: горайко",
      "Спуск",
      "Переезд в Киото",
-     "Вечер в Киото"
+     "Вечер в Киото",
+     "Японские фразы дня"
     ],
-    "lines": 37,
+    "lines": 47,
     "snippet": "**Дата:** суббота, 4 сентября 2027 · **Формат:** утренний выход на вершину, спуск, переезд"
    },
    "keywords": [
     "киото",
     "спуск",
     "мин",
+    "автобус",
     "рассвет",
     "станции",
-    "автобус",
     "день",
     "переезд",
     "кратера",
@@ -3815,26 +3825,27 @@
   {
    "path": "routes/japan/generated/slice-day4/выходные/Гид.md",
    "ext": ".md",
-   "size": 2518,
-   "sha1": "de599cb53238417710a7fc2175db7cf67b6cfd5f",
-   "mtime": 1795546772,
+   "size": 3188,
+   "sha1": "4e75963e76bfc15f2b7e7439254214816eff2f04",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 4 · Киото (полдня) → экспресс Куросио → Кии-Танабэ",
      "Утро в Киото — два варианта",
      "Переезд в Кии-Танабэ",
-     "Вечер в Танабэ"
+     "Вечер в Танабэ",
+     "Японские фразы дня"
     ],
-    "lines": 32,
+    "lines": 42,
     "snippet": "**Дата:** воскресенье, 5 сентября 2027 · **Формат:** город + переезд"
    },
    "keywords": [
     "кии-танабэ",
     "вокзала",
     "киото",
-    "день",
     "экспресс",
     "куросио",
+    "день",
     "завтра",
     "переезд",
     "кинокуни",
@@ -3852,7 +3863,7 @@
    "ext": ".json",
    "size": 2191,
    "sha1": "b773b8aa72fd3f49cd7716344710e389a3ae024e",
-   "mtime": 1795546772
+   "mtime": 1795955758
   },
   {
    "path": "routes/japan/generated/slice-day5/входные/texts.json",
@@ -3866,7 +3877,7 @@
    "ext": ".gpx",
    "size": 52105,
    "sha1": "160eca6f563b97120673e07cf3e2798d212de1a4",
-   "mtime": 1795546772
+   "mtime": 1795955758
   },
   {
    "path": "routes/japan/generated/slice-day5/выходные/Гид.html",
@@ -3910,9 +3921,9 @@
   {
    "path": "routes/japan/generated/slice-day5/выходные/Гид.md",
    "ext": ".md",
-   "size": 6575,
-   "sha1": "cca93d33c1a6f632b2fed360e72fe1324fca33f8",
-   "mtime": 1795546772,
+   "size": 7454,
+   "sha1": "caba1ee3724acc2ffe8b000d33ae00dabacb42b2",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 5 · Такидзири → Такахара → Цугизакура · Кумано Кодо Накахэти",
@@ -3921,9 +3932,10 @@
      "Аудиогид дня",
      "Вечер в Цугизакура/Нонака",
      "Запасные сценарии",
-     "Что взять с утра"
+     "Что взять с утра",
+     "Японские фразы дня"
     ],
-    "lines": 68,
+    "lines": 80,
     "snippet": "> Первый трековый день: официальный вход в священные горы Кумано и самый длинный подъём похода."
    },
    "keywords": [
@@ -4058,9 +4070,9 @@
   {
    "path": "routes/japan/generated/slice-day6/выходные/Гид.md",
    "ext": ".md",
-   "size": 7837,
-   "sha1": "fd11913126005ec586ed04bb3599ba587f62270d",
-   "mtime": 1795374025,
+   "size": 8632,
+   "sha1": "24c369808e14ffe24240b895725c81deee15ffdc",
+   "mtime": 1795955748,
    "outline": {
     "headings": [
      "День 6 · Цугизакура → Хонгу · Кумано Кодо Накахэти",
@@ -4068,9 +4080,10 @@
      "Аудиогид дня",
      "Вечер: Оюнохара и Юноминэ",
      "Запасные сценарии",
-     "Что взять с утра"
+     "Что взять с утра",
+     "Японские фразы дня"
     ],
-    "lines": 100,
+    "lines": 111,
     "snippet": "> Вертикальный срез веб-гида (T-005): один полный пеший день с профилем,"
    },
    "keywords": [
@@ -4078,8 +4091,8 @@
     "аудио",
     "mp3",
     "хонгу",
-    "кумано",
     "автобус",
+    "кумано",
     "хоссиммон-одзи",
     "оюнохара",
     "хонгу-тайся",
@@ -4168,7 +4181,7 @@
    "ext": ".json",
    "size": 2345,
    "sha1": "47078d6cccc2a31a2c2b197167a8c394496fe15f",
-   "mtime": 1795546772
+   "mtime": 1795955758
   },
   {
    "path": "routes/japan/generated/slice-day7/входные/texts.json",
@@ -4182,7 +4195,7 @@
    "ext": ".gpx",
    "size": 23371,
    "sha1": "69673a119407fd83df1e80324b50e4b08c5ba23b",
-   "mtime": 1795546772
+   "mtime": 1795955758
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/Гид.html",
@@ -4228,9 +4241,9 @@
   {
    "path": "routes/japan/generated/slice-day7/выходные/Гид.md",
    "ext": ".md",
-   "size": 7510,
-   "sha1": "24e42c5273f5fc2854c86d823dc2fc65066a017e",
-   "mtime": 1795546772,
+   "size": 8078,
+   "sha1": "bfa6f58aca293f34a1a4043e02fd81d643cecc58",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 7 · Когумотори-гоэ · Хонгу → Когути → Кацуура",
@@ -4239,16 +4252,17 @@
      "Аудиогид дня",
      "Вечер в Кацуура",
      "Запасные сценарии",
-     "Что взять с утра"
+     "Что взять с утра",
+     "Японские фразы дня"
     ],
-    "lines": 73,
+    "lines": 82,
     "snippet": "> «Схватить малое облако»: самый тихий и лесной перевал Накахэти — и выход к Тихому океану."
    },
    "keywords": [
     "мин",
     "когути",
-    "нати",
     "автобус",
+    "нати",
     "аудио",
     "mp3",
     "укэгава",
@@ -4357,22 +4371,23 @@
   {
    "path": "routes/japan/generated/slice-day8/выходные/Гид.md",
    "ext": ".md",
-   "size": 3211,
-   "sha1": "b4cb9c4282ffc1a29f70aef1e242963165ac8e70",
-   "mtime": 1795546772,
+   "size": 3876,
+   "sha1": "396dd93aae3cba237e841039ee256938a10ffcb5",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 8 · Нати и Сингу → переезд в Осаку",
      "Утро: Нати (если не успели вчера)",
      "Сингу: Хаятама-тайся и Камикура-дзиндзя",
-     "Переезд в Осаку"
+     "Переезд в Осаку",
+     "Японские фразы дня"
     ],
-    "lines": 33,
+    "lines": 43,
     "snippet": "**Дата:** четверг, 9 сентября 2027 · **Формат:** города и святыни + дальний переезд"
    },
    "keywords": [
-    "сингу",
     "нати",
+    "сингу",
     "кумано",
     "переезд",
     "лет",
@@ -4422,27 +4437,28 @@
   {
    "path": "routes/japan/generated/slice-day9/выходные/Гид.md",
    "ext": ".md",
-   "size": 1660,
-   "sha1": "c8b3439eafc77b0fbea294f19b197f8c7fcbcccc",
-   "mtime": 1795546772,
+   "size": 2251,
+   "sha1": "94c4c44d02941b8f5f05463cd6fd8e55f41db9a0",
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "День 9 · Осака · вылет из Кансая",
      "Утро",
      "Вылет",
-     "Что проверить накануне"
+     "Что проверить накануне",
+     "Японские фразы дня"
     ],
-    "lines": 28,
+    "lines": 37,
     "snippet": "**Дата:** пятница, 10 сентября 2027 · **Формат:** выезд"
    },
    "keywords": [
+    "аэропорт",
+    "кансай",
     "мин",
     "при",
     "день",
     "осака",
     "вылет",
-    "аэропорт",
-    "кансай",
     "трансфер",
     "намбы",
     "проверить"
@@ -4494,7 +4510,7 @@
    "ext": ".md",
    "size": 7049,
    "sha1": "42714f43586c23c371078145dbfec057738f8c47",
-   "mtime": 1795952642,
+   "mtime": 1795955758,
    "outline": {
     "headings": [
      "Билеты и перелёты",
@@ -4697,7 +4713,7 @@
    "ext": ".html",
    "size": 11156,
    "sha1": "71845349879b5879f6d7c0fdf4841b301c8cea78",
-   "mtime": 1795952644,
+   "mtime": 1795955771,
    "outline": {
     "headings": [],
     "lines": 128,
@@ -4940,8 +4956,8 @@
    "path": "routes/japan/generated/гид.json",
    "ext": ".json",
    "size": 7331,
-   "sha1": "af1f57e4cb79c9090a3282dd511bcf906d7cbb71",
-   "mtime": 1795952644
+   "sha1": "20b5928ad4ceca7cd463124920ed02b7c8e86a54",
+   "mtime": 1795955771
   },
   {
    "path": "routes/japan/generated/маршрут.ics",
