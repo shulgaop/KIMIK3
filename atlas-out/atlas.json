@@ -1509,9 +1509,9 @@
   {
    "path": "route_app/scripts/test_tickets.py",
    "ext": ".py",
-   "size": 6877,
-   "sha1": "5da2e9c465d96e78859dad903254263bf33e8954",
-   "mtime": 1795949044,
+   "size": 13705,
+   "sha1": "8fbc543f0f9c1face197fd8644d73d593d8780fa",
+   "mtime": 1795951614,
    "outline": {
     "symbols": [
      "TestVacation",
@@ -1521,28 +1521,41 @@
      "test_",
      "test_",
      "test_",
+     "Test",
+     "test_",
+     "test_",
      "TestDeeplinks",
+     "test_",
+     "test_",
+     "TestSchengenFilter",
+     "_",
+     "test_",
+     "test_",
+     "Test",
+     "_",
+     "test_",
      "test_",
      "test_",
      "TestStorage",
      "test_"
     ],
-    "lines": 123
+    "lines": 248
    },
    "keywords": [
     "self",
-    "date",
     "def",
-    "варианты",
     "import",
+    "date",
+    "iata",
+    "конфиг",
+    "msq",
+    "tickets",
     "assertequal",
-    "vacation",
-    "path",
-    "конфиг_японии",
-    "tmp"
+    "текст"
    ],
    "part_numbers": [
-    "E402"
+    "E402",
+    "MSQ010927TYO100927"
    ]
   },
   {
@@ -1713,52 +1726,54 @@
   {
    "path": "route_app/scripts/tickets/config.py",
    "ext": ".py",
-   "size": 8199,
-   "sha1": "725573dcbc3eb39c15403c6fe6b49321ef9721e1",
-   "mtime": 1795949044,
+   "size": 11574,
+   "sha1": "3753c568b66d3b4fabacb18e1a718e57a16068d5",
+   "mtime": 1795949878,
    "outline": {
     "symbols": [
+     "_",
      "_"
     ],
-    "lines": 155
+    "lines": 205
    },
    "keywords": [
+    "get",
     "город",
     "iata",
+    "сырьё",
     "дом",
     "дата",
-    "сырьё",
-    "get",
-    "окно_возврата",
-    "date",
-    "yaml",
-    "праздники"
+    "str",
+    "float",
+    "маршрута",
+    "yaml"
    ],
    "part_numbers": []
   },
   {
    "path": "route_app/scripts/tickets/report.py",
    "ext": ".py",
-   "size": 6898,
-   "sha1": "51b80b4d912b17d181050431608a9c52b947b3ad",
-   "mtime": 1795949044,
+   "size": 14269,
+   "sha1": "96165a9e0da5ddbb3728a56268e059278c66c406",
+   "mtime": 1795951645,
    "outline": {
     "symbols": [
+     "_",
      "_"
     ],
-    "lines": 114
+    "lines": 230
    },
    "keywords": [
-    "append",
     "линии",
+    "append",
     "конфиг",
+    "профиль",
+    "пункт",
+    "цены",
+    "return",
     "none",
-    "вариант",
-    "трансфер",
-    "предложения",
-    "пометки",
-    "вылет",
-    "возврат"
+    "предложение",
+    "предложения"
    ],
    "part_numbers": []
   },
@@ -2130,9 +2145,9 @@
   {
    "path": "routes/japan/CONTEXT.md",
    "ext": ".md",
-   "size": 17143,
-   "sha1": "a106d047138687be2bc438a34397bf4d21b0e4b9",
-   "mtime": 1795949044,
+   "size": 18156,
+   "sha1": "938b7c0ed89f6e643eb7ec0a3d922912b26c3662",
+   "mtime": 1795952825,
    "outline": {
     "headings": [
      "CONTEXT.md — маршрут «Япония» (единственный операционный снимок)",
@@ -2143,20 +2158,20 @@
      "Ссылки",
      "Замечания"
     ],
-    "lines": 195,
+    "lines": 203,
     "snippet": "Обновлён: 2026-11-24. Поддерживается по `routes/japan/AGENTS.md` §13."
    },
    "keywords": [
+    "data",
     "фудзи",
     "routes",
     "japan",
-    "data",
     "github",
     "make_site",
     "mp3",
+    "generated",
     "json",
-    "route_app",
-    "дней"
+    "route_app"
    ],
    "part_numbers": [
     "D-001",
@@ -2554,9 +2569,9 @@
   {
    "path": "routes/japan/config/tickets.yaml",
    "ext": ".yaml",
-   "size": 2509,
-   "sha1": "1d7b4fa3c3a4530c502b8e6234765bbf35999034",
-   "mtime": 1795949044
+   "size": 4225,
+   "sha1": "f6d64d57f913c92793cd1d4ec263b7efb3057a4b",
+   "mtime": 1795949946
   },
   {
    "path": "routes/japan/data/_chain.json",
@@ -2974,16 +2989,16 @@
   {
    "path": "routes/japan/data/make_index.py",
    "ext": ".py",
-   "size": 7698,
-   "sha1": "c15a1f3bcc54e8fa7f44d7a3326e6f6a53363801",
-   "mtime": 1795548697,
+   "size": 7947,
+   "sha1": "bdb0a4b74d8921288710955db750cde450141803",
+   "mtime": 1795952620,
    "outline": {
     "symbols": [
      "_css_",
      "_",
      "main"
     ],
-    "lines": 158
+    "lines": 161
    },
    "keywords": [
     "html",
@@ -3036,28 +3051,28 @@
   {
    "path": "routes/japan/data/make_pages_html.py",
    "ext": ".py",
-   "size": 3527,
-   "sha1": "2fd5007f16695858140cc3e94b75e4a79d960938",
-   "mtime": 1795548652,
+   "size": 4944,
+   "sha1": "b5ba4985f9c4d0a7b86e791ace77ee76ebd9370b",
+   "mtime": 1795952635,
    "outline": {
     "symbols": [
      "h1_of",
      "build",
      "main"
     ],
-    "lines": 80
+    "lines": 102
    },
    "keywords": [
-    "source",
+    "root",
     "япония",
+    "билеты",
+    "source",
     "json",
     "import",
     "eng",
-    "title",
-    "md_text",
-    "days",
-    "root",
-    "md_path"
+    "encoding",
+    "utf-8",
+    "title"
    ],
    "part_numbers": [
     "E402"
@@ -3212,37 +3227,40 @@
   {
    "path": "routes/japan/data/prices/history.json",
    "ext": ".json",
-   "size": 11495,
-   "sha1": "bb1677185e41fa6ab3fb28c6ebd8e51edcc066da",
-   "mtime": 1795949044
+   "size": 54435,
+   "sha1": "a5ecf281a9651e2c83cc04faa96a7898927fffa9",
+   "mtime": 1795951626
   },
   {
    "path": "routes/japan/data/prices/отчёт-2026-11-29.md",
    "ext": ".md",
-   "size": 6100,
-   "sha1": "d58e101f6524656df780ec8338001e9f61c612aa",
-   "mtime": 1795949044,
+   "size": 6859,
+   "sha1": "945a059a4ecccd060019ca80e64e4735c3be1e64",
+   "mtime": 1795951655,
    "outline": {
     "headings": [
      "Билеты: Минск → Токио",
      "Оптимум отпуска",
-     "Цены",
+     "Цены сейчас (дверь-в-дверь)",
+     "Минимумы за всё наблюдение",
+     "Динамика цен",
+     "Пересадки и время дверь-в-дверь",
      "Ссылки поиска"
     ],
-    "lines": 44,
+    "lines": 73,
     "snippet": "Снимок 29.11.2026 · окна: прилёт 01.09–02.09, возврат 10.09–12.09"
    },
    "keywords": [
-    "google",
-    "flights",
     "https",
     "www",
     "aviasales",
-    "com",
-    "travel",
-    "tyo",
     "search",
-    "msq"
+    "msq",
+    "google",
+    "flights",
+    "mow",
+    "купить",
+    "com"
    ],
    "part_numbers": [
     "MOW010927TYO100927",
@@ -3256,15 +3274,7 @@
     "MSQ010927TYO120927",
     "MSQ310827TYO100927",
     "MSQ310827TYO110927",
-    "MSQ310827TYO120927",
-    "VNO010927TYO100927",
-    "VNO010927TYO110927",
-    "VNO010927TYO120927",
-    "VNO310827TYO100927",
-    "VNO310827TYO110927",
-    "VNO310827TYO120927",
-    "WAW010927TYO100927",
-    "WAW010927TYO110927"
+    "MSQ310827TYO120927"
    ]
   },
   {
@@ -3509,7 +3519,7 @@
    "ext": ".html",
    "size": 11378,
    "sha1": "2d6c18bea3e3a55c7b2fadb169179c18a615a67c",
-   "mtime": 1795549140,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 156,
@@ -3597,7 +3607,7 @@
    "ext": ".html",
    "size": 34244,
    "sha1": "fb8ac384350c2de1854a6a669872f6dc96e87b90",
-   "mtime": 1795549140,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 279,
@@ -3703,7 +3713,7 @@
    "ext": ".html",
    "size": 11583,
    "sha1": "06024ab5759fbbddcb65c112793b11b33bc3fbe6",
-   "mtime": 1795549140,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 158,
@@ -3776,7 +3786,7 @@
    "ext": ".html",
    "size": 10614,
    "sha1": "e5c55832add2d20b0ccbaced8559580587846a05",
-   "mtime": 1795549140,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 150,
@@ -3863,7 +3873,7 @@
    "ext": ".html",
    "size": 29918,
    "sha1": "7bade46ebca30a78984fe0455323b87410c629db",
-   "mtime": 1795549140,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 287,
@@ -4009,7 +4019,7 @@
    "ext": ".html",
    "size": 34128,
    "sha1": "982039794efecb097b5d01f564539f6c607cdc17",
-   "mtime": 1795549141,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 393,
@@ -4179,7 +4189,7 @@
    "ext": ".html",
    "size": 35257,
    "sha1": "7314799f4b70c11545331a626d43edf253fe62e3",
-   "mtime": 1795549141,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 306,
@@ -4315,7 +4325,7 @@
    "ext": ".html",
    "size": 11452,
    "sha1": "e045269c54ccf827ee780c2b4ef32f3710ee3d02",
-   "mtime": 1795549141,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 151,
@@ -4387,7 +4397,7 @@
    "ext": ".html",
    "size": 9028,
    "sha1": "9aaa57ef65977877d17598cf0f0ab72ad651ef57",
-   "mtime": 1795549141,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 143,
@@ -4442,11 +4452,96 @@
    ]
   },
   {
+   "path": "routes/japan/generated/Билеты.html",
+   "ext": ".html",
+   "size": 19502,
+   "sha1": "28d6885e25207249066f6361c5e676fdf2f02f90",
+   "mtime": 1795952644,
+   "outline": {
+    "headings": [],
+    "lines": 382,
+    "snippet": "<!DOCTYPE html>"
+   },
+   "keywords": [
+    "href",
+    "strong",
+    "www",
+    "https",
+    "aviasales",
+    "var",
+    "search",
+    "msq",
+    "google",
+    "flights"
+   ],
+   "part_numbers": [
+    "MOW010927TYO100927",
+    "MOW010927TYO110927",
+    "MOW010927TYO120927",
+    "MOW310827TYO100927",
+    "MOW310827TYO110927",
+    "MOW310827TYO120927",
+    "MSQ010927TYO100927",
+    "MSQ010927TYO110927",
+    "MSQ010927TYO120927",
+    "MSQ310827TYO100927",
+    "MSQ310827TYO110927",
+    "MSQ310827TYO120927"
+   ]
+  },
+  {
+   "path": "routes/japan/generated/Билеты.md",
+   "ext": ".md",
+   "size": 7049,
+   "sha1": "42714f43586c23c371078145dbfec057738f8c47",
+   "mtime": 1795952642,
+   "outline": {
+    "headings": [
+     "Билеты и перелёты",
+     "Билеты: Минск → Токио",
+     "Оптимум отпуска",
+     "Цены сейчас (дверь-в-дверь)",
+     "Минимумы за всё наблюдение",
+     "Динамика цен",
+     "Пересадки и время дверь-в-дверь",
+     "Ссылки поиска"
+    ],
+    "lines": 77,
+    "snippet": "> Страница обновляется еженедельно (воскресенье 09:07). Последний снимок цен: 2026-11-29."
+   },
+   "keywords": [
+    "https",
+    "www",
+    "aviasales",
+    "search",
+    "msq",
+    "google",
+    "flights",
+    "mow",
+    "купить",
+    "com"
+   ],
+   "part_numbers": [
+    "MOW010927TYO100927",
+    "MOW010927TYO110927",
+    "MOW010927TYO120927",
+    "MOW310827TYO100927",
+    "MOW310827TYO110927",
+    "MOW310827TYO120927",
+    "MSQ010927TYO100927",
+    "MSQ010927TYO110927",
+    "MSQ010927TYO120927",
+    "MSQ310827TYO100927",
+    "MSQ310827TYO110927",
+    "MSQ310827TYO120927"
+   ]
+  },
+  {
    "path": "routes/japan/generated/Бронирования.html",
    "ext": ".html",
    "size": 14819,
    "sha1": "69963500047284dc7afae6905f143808390a8d95",
-   "mtime": 1795549141,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 270,
@@ -4520,7 +4615,7 @@
    "ext": ".html",
    "size": 15649,
    "sha1": "b8dda6aab75e14a2a2768315c595fb5569fd09dc",
-   "mtime": 1795549141,
+   "mtime": 1795952643,
    "outline": {
     "headings": [],
     "lines": 272,
@@ -4600,9 +4695,9 @@
   {
    "path": "routes/japan/generated/Гид.html",
    "ext": ".html",
-   "size": 10908,
-   "sha1": "50811c96cc876bc9c080cf4d1f65ddaf2946bfd7",
-   "mtime": 1795549141,
+   "size": 11156,
+   "sha1": "71845349879b5879f6d7c0fdf4841b301c8cea78",
+   "mtime": 1795952644,
    "outline": {
     "headings": [],
     "lines": 128,
@@ -4613,8 +4708,8 @@
     "div",
     "html",
     "padding",
-    "color",
     "href",
+    "color",
     "margin",
     "font-size",
     "rem",
@@ -4627,7 +4722,7 @@
    "ext": ".html",
    "size": 16309,
    "sha1": "109d95f6a326b3234929b5b5dca33e5ec0048ad6",
-   "mtime": 1795549141,
+   "mtime": 1795952644,
    "outline": {
     "headings": [],
     "lines": 169,
@@ -4845,8 +4940,8 @@
    "path": "routes/japan/generated/гид.json",
    "ext": ".json",
    "size": 7331,
-   "sha1": "3c0a3f7f4e9bb739ce054f169507f6faf8e09b84",
-   "mtime": 1795549141
+   "sha1": "af1f57e4cb79c9090a3282dd511bcf906d7cbb71",
+   "mtime": 1795952644
   },
   {
    "path": "routes/japan/generated/маршрут.ics",

@@ -35,6 +35,26 @@ PAGES = {
 }
 
 
+def обновить_билеты() -> Path | None:
+    """Скопировать последний отчёт мониторинга в generated/Билеты.md.
+
+    Страница «Билеты» гида — это тот же markdown-отчёт, что пишет модуль
+    tickets в data/prices/; здесь он подмешивается в комплект перед сборкой
+    страниц. Возвращает путь к written файлу или None, если отчётов ещё нет.
+    """
+    каталог = ROOT / "data" / "prices"
+    отчёты = sorted(каталог.glob("отчёт-*.md"))
+    if not отчёты:
+        return None
+    последний = отчёты[-1]
+    дата_снимка = последний.stem.replace("отчёт-", "")
+    заголовок = (f"# Билеты и перелёты\n\n> Страница обновляется еженедельно "
+                 f"(воскресенье 09:07). Последний снимок цен: {дата_снимка}.\n\n")
+    текст = заголовок + последний.read_text(encoding="utf-8")
+    (ROOT / "generated" / "Билеты.md").write_text(текст, encoding="utf-8")
+    return ROOT / "generated" / "Билеты.md"
+
+
 def h1_of(md_path):
     """Первый H1 markdown-документа — запасной источник заголовка."""
     m = re.search(r"^#\s+(.+)$", md_path.read_text(encoding="utf-8"), flags=re.M)
@@ -64,6 +84,8 @@ def build(source, title, out):
 
 def main():
     gen = ROOT / "generated"
+    обновить_билеты()
+    PAGES["Билеты.md"] = "Япония 2027 · Билеты и перелёты"
     days = json.loads((ROOT / "config" / "days.json").read_text(encoding="utf-8"))
     for sl in sorted(gen.glob("slice-day*")):
         num = sl.name.replace("slice-day", "")
