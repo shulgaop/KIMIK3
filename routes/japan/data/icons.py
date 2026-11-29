@@ -174,3 +174,79 @@ def add_favicon(html: str) -> str:
     if 'rel="icon"' in html:
         return html
     return html.replace("</head>", FAVICON_LINK + "\n</head>", 1)
+
+
+# Озвучка фраз: Web Speech API (speechSynthesis) — без сети и файлов,
+# голос ja-JP берётся из системы (на iPhone: Настройки → Специальные
+# возможности → Произнесение → Голоса → 日本語). Скрипт ищет секцию
+# «Японские фразы дня» и добавляет кнопки; на страницах без секции
+# (Билеты, Бронирования…) ничего не делает.
+_TTS_JS = """<script>
+(() => {
+  const h2 = [...document.querySelectorAll('h2')]
+    .find(x => x.textContent.includes('Японские фразы дня'));
+  if (!h2) return;
+  let node = h2.nextElementSibling;
+  while (node && node.tagName !== 'TABLE'
+         && !(node.querySelector && node.querySelector('table')))
+    node = node.nextElementSibling;
+  const table = node ? (node.tagName === 'TABLE' ? node
+                        : node.querySelector('table')) : null;
+  if (!table) return;
+  const style = document.createElement('style');
+  style.textContent = '.tts-btn{cursor:pointer;border:1px solid var(--line);'
+    + 'background:var(--card);border-radius:6px;padding:2px 8px;'
+    + 'font-size:.85rem;color:var(--ink)}'
+    + '.tts-btn:focus-visible{outline:3px solid #d57a57;outline-offset:2px}'
+    + '@media print{.tts-btn{display:none}}';
+  document.head.appendChild(style);
+  const jaVoice = () => (window.speechSynthesis.getVoices() || [])
+    .find(v => v.lang && v.lang.toLowerCase().startsWith('ja'));
+  const speak = (text) => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'ja-JP';
+    const v = jaVoice();
+    if (v) u.voice = v;
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+  };
+  if (window.speechSynthesis.onvoiceschanged !== undefined)
+    speechSynthesis.onvoiceschanged = () => {};
+  for (const row of table.rows) {
+    if (row.cells.length < 2 || row.cells[0].tagName === 'TH') continue;
+    const cell = row.insertCell(-1);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'tts-btn';
+    btn.textContent = '🔊';
+    btn.setAttribute('aria-label', 'Озвучить по-японски');
+    btn.addEventListener('click', () => speak(row.cells[1].textContent));
+    cell.appendChild(btn);
+  }
+  const all = document.createElement('button');
+  all.type = 'button';
+  all.className = 'tts-btn';
+  all.style.marginLeft = '8px';
+  all.textContent = '🔊 Озвучить все';
+  const intro = h2.nextElementSibling;
+  (intro && intro.tagName === 'P' ? intro : h2).appendChild(all);
+  all.addEventListener('click', () => {
+    speechSynthesis.cancel();
+    for (const row of table.rows) {
+      if (row.cells.length < 2 || row.cells[0].tagName === 'TH') continue;
+      const u = new SpeechSynthesisUtterance(row.cells[1].textContent);
+      u.lang = 'ja-JP';
+      const v = jaVoice();
+      if (v) u.voice = v;
+      speechSynthesis.speak(u);
+    }
+  });
+})();
+</script>"""
+
+
+def add_tts(html: str) -> str:
+    """Добавить кнопки озвучки к таблице фраз; идемпотентно."""
+    if "tts-btn" in html:
+        return html
+    return html.replace("</body>", _TTS_JS + "\n</body>", 1)

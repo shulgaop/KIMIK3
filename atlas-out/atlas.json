@@ -2145,9 +2145,9 @@
   {
    "path": "routes/japan/CONTEXT.md",
    "ext": ".md",
-   "size": 18577,
-   "sha1": "9de1b7a75c27f261c380915cff7ef940dca592b0",
-   "mtime": 1795955863,
+   "size": 19095,
+   "sha1": "3fc454146beeec94810a907aa2c7bbd1d1a1d048",
+   "mtime": 1795956658,
    "outline": {
     "headings": [
      "CONTEXT.md — маршрут «Япония» (единственный операционный снимок)",
@@ -2158,7 +2158,7 @@
      "Ссылки",
      "Замечания"
     ],
-    "lines": 207,
+    "lines": 212,
     "snippet": "Обновлён: 2026-11-24. Поддерживается по `routes/japan/AGENTS.md` §13."
    },
    "keywords": [
@@ -2898,30 +2898,31 @@
   {
    "path": "routes/japan/data/icons.py",
    "ext": ".py",
-   "size": 10676,
-   "sha1": "40d28687451c4c6f820878aebd90321ba7a3698e",
-   "mtime": 1795549127,
+   "size": 13950,
+   "sha1": "8c81d09d8b62d92fdf9dff0de45d331646f7ec6d",
+   "mtime": 1795956572,
    "outline": {
     "symbols": [
      "classify",
      "_",
      "decorate_markdown",
      "_favicon_uri",
-     "add_favicon"
+     "add_favicon",
+     "add_tts"
     ],
-    "lines": 177
+    "lines": 253
    },
    "keywords": [
     "path",
-    "категория",
+    "const",
     "str",
+    "return",
+    "html",
+    "node",
+    "категория",
     "svg",
     "none",
-    "circle",
-    "return",
-    "текст",
-    "ячейки",
-    "html"
+    "row"
    ],
    "part_numbers": [
     "C17",
@@ -3058,9 +3059,9 @@
   {
    "path": "routes/japan/data/make_pages_html.py",
    "ext": ".py",
-   "size": 4944,
-   "sha1": "b5ba4985f9c4d0a7b86e791ace77ee76ebd9370b",
-   "mtime": 1795952635,
+   "size": 4962,
+   "sha1": "c715b884186585be9a725a28ccefec9d1d2af9ee",
+   "mtime": 1795956499,
    "outline": {
     "symbols": [
      "h1_of",
@@ -3524,25 +3525,25 @@
   {
    "path": "routes/japan/generated/slice-day1/выходные/Гид.html",
    "ext": ".html",
-   "size": 13103,
-   "sha1": "81816e6dde44a3e3deb603e85aa210abc38787b2",
-   "mtime": 1795955758,
+   "size": 15640,
+   "sha1": "03cb9ee96e1b336b0eea8246114cb1d68debd6a1",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 189,
+    "lines": 251,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
-    "strong",
     "var",
+    "strong",
+    "const",
     "padding",
-    "nav",
     "display",
-    "code",
-    "class",
+    "table",
+    "nav",
     "background",
     "color",
-    "margin"
+    "font-size"
    ],
    "part_numbers": [
     "M10",
@@ -3613,12 +3614,12 @@
   {
    "path": "routes/japan/generated/slice-day2/выходные/Гид.html",
    "ext": ".html",
-   "size": 36478,
-   "sha1": "950ced26321e182af368163fc6f3ddc1abaaefec",
-   "mtime": 1795955759,
+   "size": 39015,
+   "sha1": "a54902a80d37cbaf5b892107a241f5584eb68377",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 317,
+    "lines": 379,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
@@ -3630,8 +3631,8 @@
     "round",
     "none",
     "var",
-    "stroke",
-    "fffdf8"
+    "style",
+    "stroke"
    ],
    "part_numbers": [
     "D-006",
@@ -3720,25 +3721,25 @@
   {
    "path": "routes/japan/generated/slice-day3/выходные/Гид.html",
    "ext": ".html",
-   "size": 13641,
-   "sha1": "c1d6536514de8fcf4ba1ec86d5ecf2460940d846",
-   "mtime": 1795955759,
+   "size": 16178,
+   "sha1": "bc92be396c319fe99e0c78244e89528013bca601",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 186,
+    "lines": 248,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
     "var",
     "strong",
+    "const",
     "padding",
-    "nav",
     "display",
-    "class",
-    "width",
+    "table",
+    "nav",
     "background",
     "color",
-    "margin"
+    "font-size"
    ],
    "part_numbers": [
     "M10",
@@ -3794,25 +3795,25 @@
   {
    "path": "routes/japan/generated/slice-day4/выходные/Гид.html",
    "ext": ".html",
-   "size": 10614,
-   "sha1": "e5c55832add2d20b0ccbaced8559580587846a05",
-   "mtime": 1795952643,
+   "size": 14773,
+   "sha1": "54255134220356ec54fda96062353e2d698ad5fd",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 150,
+    "lines": 240,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
     "var",
     "strong",
+    "const",
     "padding",
-    "nav",
     "display",
+    "table",
+    "nav",
     "background",
     "color",
-    "margin",
-    "font-size",
-    "rem"
+    "font-size"
    ],
    "part_numbers": [
     "M10",
@@ -3882,12 +3883,12 @@
   {
    "path": "routes/japan/generated/slice-day5/выходные/Гид.html",
    "ext": ".html",
-   "size": 29918,
-   "sha1": "7bade46ebca30a78984fe0455323b87410c629db",
-   "mtime": 1795952643,
+   "size": 34359,
+   "sha1": "8b4eff253aaf69694b20d5d65af67c95070f0786",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 287,
+    "lines": 387,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
@@ -3897,10 +3898,10 @@
     "width",
     "height",
     "round",
-    "none",
     "var",
-    "font-size",
-    "stroke"
+    "none",
+    "strong",
+    "style"
    ],
    "part_numbers": [
     "D-012",
@@ -4029,12 +4030,12 @@
   {
    "path": "routes/japan/generated/slice-day6/выходные/Гид.html",
    "ext": ".html",
-   "size": 34128,
-   "sha1": "982039794efecb097b5d01f564539f6c607cdc17",
-   "mtime": 1795952643,
+   "size": 38697,
+   "sha1": "48aecc38afdd0d53bf92a22739fd70f75262e9fb",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 393,
+    "lines": 483,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
@@ -4045,9 +4046,9 @@
     "height",
     "round",
     "none",
-    "var",
     "strong",
-    "font-size"
+    "var",
+    "style"
    ],
    "part_numbers": [
     "D-012",
@@ -4200,12 +4201,12 @@
   {
    "path": "routes/japan/generated/slice-day7/выходные/Гид.html",
    "ext": ".html",
-   "size": 35257,
-   "sha1": "7314799f4b70c11545331a626d43edf253fe62e3",
-   "mtime": 1795952643,
+   "size": 39593,
+   "sha1": "360572d480c7eee96bf66ffe77f03578f83a29bd",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 306,
+    "lines": 391,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
@@ -4217,8 +4218,8 @@
     "round",
     "none",
     "var",
-    "stroke",
-    "fffdf8"
+    "style",
+    "stroke"
    ],
    "part_numbers": [
     "D-012",
@@ -4337,28 +4338,29 @@
   {
    "path": "routes/japan/generated/slice-day8/выходные/Гид.html",
    "ext": ".html",
-   "size": 11452,
-   "sha1": "e045269c54ccf827ee780c2b4ef32f3710ee3d02",
-   "mtime": 1795952643,
+   "size": 16362,
+   "sha1": "bd60918ba38ffc012d7a548c5580f7a178442a20",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 151,
+    "lines": 241,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
-    "var",
     "strong",
+    "var",
+    "const",
     "padding",
-    "nav",
     "display",
+    "table",
+    "nav",
+    "width",
     "background",
-    "color",
-    "margin",
-    "font-size",
-    "rem"
+    "color"
    ],
    "part_numbers": [
     "M10",
+    "M12",
     "S-008",
     "S-013",
     "S-022",
@@ -4410,25 +4412,25 @@
   {
    "path": "routes/japan/generated/slice-day9/выходные/Гид.html",
    "ext": ".html",
-   "size": 9028,
-   "sha1": "9aaa57ef65977877d17598cf0f0ab72ad651ef57",
-   "mtime": 1795952643,
+   "size": 13061,
+   "sha1": "de57ce3c1efd03fa21c62e098650db529c75a802",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 143,
+    "lines": 228,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
     "var",
+    "const",
     "padding",
-    "nav",
     "display",
+    "table",
+    "nav",
     "background",
     "color",
-    "margin",
     "font-size",
-    "rem",
-    "solid"
+    "rem"
    ],
    "part_numbers": [
     "S-013"
@@ -4470,12 +4472,12 @@
   {
    "path": "routes/japan/generated/Билеты.html",
    "ext": ".html",
-   "size": 19502,
-   "sha1": "28d6885e25207249066f6361c5e676fdf2f02f90",
-   "mtime": 1795952644,
+   "size": 22039,
+   "sha1": "88e1cd7fb359d8eebd14584a26fc86b06d8f9911",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 382,
+    "lines": 444,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
@@ -4510,7 +4512,7 @@
    "ext": ".md",
    "size": 7049,
    "sha1": "42714f43586c23c371078145dbfec057738f8c47",
-   "mtime": 1795955758,
+   "mtime": 1795956589,
    "outline": {
     "headings": [
      "Билеты и перелёты",
@@ -4555,25 +4557,25 @@
   {
    "path": "routes/japan/generated/Бронирования.html",
    "ext": ".html",
-   "size": 14819,
-   "sha1": "69963500047284dc7afae6905f143808390a8d95",
-   "mtime": 1795952643,
+   "size": 17356,
+   "sha1": "ed7d56055bc9a9aa70a06a1fce3b8d5ec26fbc80",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 270,
+    "lines": 332,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
     "code",
     "var",
     "href",
+    "const",
     "https",
     "com",
     "padding",
-    "nav",
-    "ожидается",
+    "table",
     "display",
-    "www"
+    "nav"
    ],
    "part_numbers": [
     "S-007",
@@ -4629,25 +4631,25 @@
   {
    "path": "routes/japan/generated/Бюджет.html",
    "ext": ".html",
-   "size": 15649,
-   "sha1": "b8dda6aab75e14a2a2768315c595fb5569fd09dc",
-   "mtime": 1795952643,
+   "size": 18186,
+   "sha1": "26eef8f5eb3de6bca18bdf14cab45f8b992ce34d",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 272,
+    "lines": 334,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
     "code",
     "var",
     "width",
+    "table",
     "height",
+    "const",
     "проверить",
-    "svg",
     "padding",
-    "class",
-    "nav",
-    "display"
+    "svg",
+    "class"
    ],
    "part_numbers": [
     "D-009",
@@ -4713,7 +4715,7 @@
    "ext": ".html",
    "size": 11156,
    "sha1": "71845349879b5879f6d7c0fdf4841b301c8cea78",
-   "mtime": 1795955771,
+   "mtime": 1795956609,
    "outline": {
     "headings": [],
     "lines": 128,
@@ -4736,12 +4738,12 @@
   {
    "path": "routes/japan/generated/Источники.html",
    "ext": ".html",
-   "size": 16309,
-   "sha1": "109d95f6a326b3234929b5b5dca33e5ec0048ad6",
-   "mtime": 1795952644,
+   "size": 18846,
+   "sha1": "ce517a02751764b0d4238b21149b85472caea3af",
+   "mtime": 1795956589,
    "outline": {
     "headings": [],
-    "lines": 169,
+    "lines": 231,
     "snippet": "<!DOCTYPE html>"
    },
    "keywords": [
@@ -4750,11 +4752,11 @@
     "com",
     "var",
     "www",
+    "const",
     "padding",
-    "nav",
     "display",
-    "background",
-    "color"
+    "nav",
+    "background"
    ],
    "part_numbers": [
     "S-001",
@@ -4956,8 +4958,8 @@
    "path": "routes/japan/generated/гид.json",
    "ext": ".json",
    "size": 7331,
-   "sha1": "20b5928ad4ceca7cd463124920ed02b7c8e86a54",
-   "mtime": 1795955771
+   "sha1": "1e0358837343873832379b7851c763a21cf2d9be",
+   "mtime": 1795956609
   },
   {
    "path": "routes/japan/generated/маршрут.ics",

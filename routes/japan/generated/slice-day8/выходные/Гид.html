@@ -81,7 +81,7 @@ blockquote{border-left:4px solid var(--accent);margin:18px 0;padding:12px 16px;b
 </div></header>
 <main class="wrap" id="top">
 <h1 id="День-8-·-Нати-и-Сингу-→-переезд-в-Осаку">День 8 · Нати и Сингу → переезд в Осаку</h1>
-<nav class="toc" id="guideNav" aria-label="Содержание"><b class="toc-title">Содержание</b><a href="#Утро:-Нати-(если-не-успели-вчера)" class="l2">Утро: Нати (если не успели вчера)</a><a href="#Сингу:-Хаятама-тайся-и-Камикура-дзиндзя" class="l2">Сингу: Хаятама-тайся и Камикура-дзиндзя</a><a href="#Переезд-в-Осаку" class="l2">Переезд в Осаку</a></nav>
+<nav class="toc" id="guideNav" aria-label="Содержание"><b class="toc-title">Содержание</b><a href="#Утро:-Нати-(если-не-успели-вчера)" class="l2">Утро: Нати (если не успели вчера)</a><a href="#Сингу:-Хаятама-тайся-и-Камикура-дзиндзя" class="l2">Сингу: Хаятама-тайся и Камикура-дзиндзя</a><a href="#Переезд-в-Осаку" class="l2">Переезд в Осаку</a><a href="#Японские-фразы-дня" class="l2">Японские фразы дня</a></nav>
 
 
 <p><strong>Дата:</strong> четверг, 9 сентября 2027 · <strong>Формат:</strong> города и святыни + дальний переезд</p>
@@ -130,6 +130,34 @@ blockquote{border-left:4px solid var(--accent);margin:18px 0;padding:12px 16px;b
 <li>Вечером — Дотонбори: финальный ужин поездки.</li>
 <li>Подготовить документы и вылетный чек-ин на завтра (Кансай).</li>
 </ul>
+<h2 id="Японские-фразы-дня">Японские фразы дня</h2>
+<p>Произношение — ориентир; покажите собеседнику японский текст, его прочтут без проблем.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Таблица с горизонтальной прокруткой"><table>
+<thead>
+<tr>
+<th>Фраза</th>
+<th>По-японски</th>
+<th>Как читается</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px;margin-right:5px"><rect width="24" height="24" rx="6" fill="#153b32"/><g fill="none" stroke="#fffdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 7.5Q12 5 19.5 7.5"/><path d="M6 10.5h12"/><path d="M8.5 10.5V20M15.5 10.5V20"/><path d="M12 6.8v3.7"/></g></svg> Где святилище Кумано Нати?</td>
+<td><strong>熊野那智大社はどこですか。</strong></td>
+<td>Kumano Nachi Taisha wa doko desu ka</td>
+</tr>
+<tr>
+<td><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px;margin-right:5px"><rect width="24" height="24" rx="6" fill="#153b32"/><g fill="none" stroke="#fffdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5S6.8 11 6.8 14.6a5.2 5.2 0 0 0 10.4 0C17.2 11 12 4.5 12 4.5z"/></g></svg> Где водопад Нати?</td>
+<td><strong>那智の滝はどこですか。</strong></td>
+<td>Nachi no taki wa doko desu ka</td>
+</tr>
+<tr>
+<td><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px;margin-right:5px"><rect width="24" height="24" rx="6" fill="#153b32"/><g fill="none" stroke="#fffdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4.5" width="14" height="11" rx="2"/><path d="M5 9.5h14"/><circle cx="9" cy="17.8" r="1.5"/><circle cx="15" cy="17.8" r="1.5"/></g></svg> Где автобус до Сингу?</td>
+<td><strong>新宮行きのバスはどこですか。</strong></td>
+<td>Shingū-yuki no basu wa doko desu ka</td>
+</tr>
+</tbody>
+</table></div>
 <hr />
 <p><em>Статус: плановый день. Расписания и цены 2027 — <code>ожидается</code> (S-013).</em></p>
 </main>
@@ -143,6 +171,68 @@ blockquote{border-left:4px solid var(--accent);margin:18px 0;padding:12px 16px;b
   });
   nav.addEventListener('click', event => { if(event.target.closest('a')) close(); });
   document.addEventListener('keydown', event => { if(event.key === 'Escape') { close(); toggle.focus(); } });
+})();
+</script>
+<script>
+(() => {
+  const h2 = [...document.querySelectorAll('h2')]
+    .find(x => x.textContent.includes('Японские фразы дня'));
+  if (!h2) return;
+  let node = h2.nextElementSibling;
+  while (node && node.tagName !== 'TABLE'
+         && !(node.querySelector && node.querySelector('table')))
+    node = node.nextElementSibling;
+  const table = node ? (node.tagName === 'TABLE' ? node
+                        : node.querySelector('table')) : null;
+  if (!table) return;
+  const style = document.createElement('style');
+  style.textContent = '.tts-btn{cursor:pointer;border:1px solid var(--line);'
+    + 'background:var(--card);border-radius:6px;padding:2px 8px;'
+    + 'font-size:.85rem;color:var(--ink)}'
+    + '.tts-btn:focus-visible{outline:3px solid #d57a57;outline-offset:2px}'
+    + '@media print{.tts-btn{display:none}}';
+  document.head.appendChild(style);
+  const jaVoice = () => (window.speechSynthesis.getVoices() || [])
+    .find(v => v.lang && v.lang.toLowerCase().startsWith('ja'));
+  const speak = (text) => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'ja-JP';
+    const v = jaVoice();
+    if (v) u.voice = v;
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+  };
+  if (window.speechSynthesis.onvoiceschanged !== undefined)
+    speechSynthesis.onvoiceschanged = () => {};
+  for (const row of table.rows) {
+    if (row.cells.length < 2 || row.cells[0].tagName === 'TH') continue;
+    const cell = row.insertCell(-1);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'tts-btn';
+    btn.textContent = '🔊';
+    btn.setAttribute('aria-label', 'Озвучить по-японски');
+    btn.addEventListener('click', () => speak(row.cells[1].textContent));
+    cell.appendChild(btn);
+  }
+  const all = document.createElement('button');
+  all.type = 'button';
+  all.className = 'tts-btn';
+  all.style.marginLeft = '8px';
+  all.textContent = '🔊 Озвучить все';
+  const intro = h2.nextElementSibling;
+  (intro && intro.tagName === 'P' ? intro : h2).appendChild(all);
+  all.addEventListener('click', () => {
+    speechSynthesis.cancel();
+    for (const row of table.rows) {
+      if (row.cells.length < 2 || row.cells[0].tagName === 'TH') continue;
+      const u = new SpeechSynthesisUtterance(row.cells[1].textContent);
+      u.lang = 'ja-JP';
+      const v = jaVoice();
+      if (v) u.voice = v;
+      speechSynthesis.speak(u);
+    }
+  });
 })();
 </script>
 </body>
