@@ -14,6 +14,8 @@ route_app/    Генератор походных документов
               webapp.py + wizard.html  Локальный веб-интерфейс: мастер
                                        генерации маршрутов + обучение
               scripts/        Python-скрипты анализа GPX, KML, ICS, аудиогида
+              scripts/tickets/ Мониторинг цен на билеты маршрута (CLI,
+                              конфиг routes/<маршрут>/config/tickets.yaml)
               examples/       Эталон «Фанские горы» (трек, гид, KML, СТАТУС)
               ТЗ_*.md         Техническое задание (скоуп MVP)
               AGENTS.md       Инструкции для кодовых агентов (Kimi Code, Claude)

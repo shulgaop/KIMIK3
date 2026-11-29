@@ -1,0 +1,247 @@
+[
+ {
+  "проверено": "2026-11-29T13:41:03",
+  "предложения": [
+   {
+    "пункт_вылета": "MSQ",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MSQ%20to%20TYO%2031.08.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/MSQ310827TYO100927)"
+   },
+   {
+    "пункт_вылета": "MSQ",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MSQ%20to%20TYO%2031.08.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/MSQ310827TYO110927)"
+   },
+   {
+    "пункт_вылета": "MSQ",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MSQ%20to%20TYO%2031.08.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/MSQ310827TYO120927)"
+   },
+   {
+    "пункт_вылета": "MSQ",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MSQ%20to%20TYO%2001.09.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/MSQ010927TYO100927)"
+   },
+   {
+    "пункт_вылета": "MSQ",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MSQ%20to%20TYO%2001.09.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/MSQ010927TYO110927)"
+   },
+   {
+    "пункт_вылета": "MSQ",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MSQ%20to%20TYO%2001.09.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/MSQ010927TYO120927)"
+   },
+   {
+    "пункт_вылета": "VNO",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=VNO%20to%20TYO%2031.08.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/VNO310827TYO100927)"
+   },
+   {
+    "пункт_вылета": "VNO",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=VNO%20to%20TYO%2031.08.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/VNO310827TYO110927)"
+   },
+   {
+    "пункт_вылета": "VNO",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=VNO%20to%20TYO%2031.08.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/VNO310827TYO120927)"
+   },
+   {
+    "пункт_вылета": "VNO",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=VNO%20to%20TYO%2001.09.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/VNO010927TYO100927)"
+   },
+   {
+    "пункт_вылета": "VNO",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=VNO%20to%20TYO%2001.09.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/VNO010927TYO110927)"
+   },
+   {
+    "пункт_вылета": "VNO",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=VNO%20to%20TYO%2001.09.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/VNO010927TYO120927)"
+   },
+   {
+    "пункт_вылета": "WAW",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=WAW%20to%20TYO%2031.08.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/WAW310827TYO100927)"
+   },
+   {
+    "пункт_вылета": "WAW",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=WAW%20to%20TYO%2031.08.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/WAW310827TYO110927)"
+   },
+   {
+    "пункт_вылета": "WAW",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=WAW%20to%20TYO%2031.08.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/WAW310827TYO120927)"
+   },
+   {
+    "пункт_вылета": "WAW",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=WAW%20to%20TYO%2001.09.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/WAW010927TYO100927)"
+   },
+   {
+    "пункт_вылета": "WAW",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=WAW%20to%20TYO%2001.09.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/WAW010927TYO110927)"
+   },
+   {
+    "пункт_вылета": "WAW",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=WAW%20to%20TYO%2001.09.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/WAW010927TYO120927)"
+   },
+   {
+    "пункт_вылета": "MOW",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MOW%20to%20TYO%2031.08.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/MOW310827TYO100927)"
+   },
+   {
+    "пункт_вылета": "MOW",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MOW%20to%20TYO%2031.08.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/MOW310827TYO110927)"
+   },
+   {
+    "пункт_вылета": "MOW",
+    "направление": "TYO",
+    "вылет": "2027-08-31",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MOW%20to%20TYO%2031.08.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/MOW310827TYO120927)"
+   },
+   {
+    "пункт_вылета": "MOW",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-10",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MOW%20to%20TYO%2001.09.2027%2010.09.2027) | [Aviasales](https://www.aviasales.ru/search/MOW010927TYO100927)"
+   },
+   {
+    "пункт_вылета": "MOW",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-11",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MOW%20to%20TYO%2001.09.2027%2011.09.2027) | [Aviasales](https://www.aviasales.ru/search/MOW010927TYO110927)"
+   },
+   {
+    "пункт_вылета": "MOW",
+    "направление": "TYO",
+    "вылет": "2027-09-01",
+    "возврат": "2027-09-12",
+    "цена_eur": null,
+    "авиакомпания": "поиск вручную",
+    "источник": "deeplinks",
+    "ссылка": "[Google Flights](https://www.google.com/travel/flights?q=MOW%20to%20TYO%2001.09.2027%2012.09.2027) | [Aviasales](https://www.aviasales.ru/search/MOW010927TYO120927)"
+   }
+  ]
+ }
+]

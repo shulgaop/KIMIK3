@@ -1,26 +1,26 @@
 {
- "root": "C:\\Users\\AlehShulha\\OneDrive\\Документы\\Kimi\\Workspaces\\АНАЛИТИКА\\KIMIK3",
+ "root": "C:\\Users\\AlehShulha\\OneDrive\\Документы\\Kimi\\Workspaces\\ЯПОНИЯ 2027\\Kimi_Agent_Гид Япония_ отдельный проект\\KIMIK3",
  "files": [
   {
    "path": ".github/workflows/pages.yml",
    "ext": ".yml",
-   "size": 1571,
-   "sha1": "351665753926f630748998548d60ca7f2d0b74de",
-   "mtime": 1795552644
+   "size": 1530,
+   "sha1": "89740c1698dfe5a2dfcd6823bdebba2bb20d8d72",
+   "mtime": 1795388991
   },
   {
    "path": ".gitignore",
    "ext": "",
-   "size": 720,
-   "sha1": "8fcbff725888a95a8e7ebd466ecb2ab10de7312a",
-   "mtime": 1795552644
+   "size": 719,
+   "sha1": "f422d8ccd7824509cd02fa876cfa4d6099922708",
+   "mtime": 1795389003
   },
   {
    "path": "AGENTS.md",
    "ext": ".md",
-   "size": 4884,
-   "sha1": "b8d165667fbb312fecd6e7686281db79c6a85f7f",
-   "mtime": 1795545839,
+   "size": 4936,
+   "sha1": "41192a2ed2c561fa18fff14f4bfeb9d2238a0ecd",
+   "mtime": 1795546373,
    "outline": {
     "headings": [
      "AGENTS.md — Trek Fourge (репозиторий KIMIK3)",
@@ -49,9 +49,9 @@
   {
    "path": "INSTALL.md",
    "ext": ".md",
-   "size": 5625,
-   "sha1": "1d6bb3e6606fd4070bde3d9c8d0caa9d7d081717",
-   "mtime": 1791791832,
+   "size": 5766,
+   "sha1": "31eb501d23e5c75953f51e61611f2800a590fcae",
+   "mtime": 1795366387,
    "outline": {
     "headings": [
      "INSTALL.md — установка и запуск",
@@ -86,9 +86,9 @@
   {
    "path": "README.md",
    "ext": ".md",
-   "size": 7214,
-   "sha1": "98000fc0b0c4a76cc4f485944453fe1140f0714f",
-   "mtime": 1795554501,
+   "size": 7404,
+   "sha1": "fb6c0dc40d3bcff1bfdd0be1741eb268355eee73",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "Фанские горы · Кольцо Чимтарги — гид и генератор походных документов",
@@ -99,7 +99,7 @@
      "Работа с Kimi Code",
      "Публикация гида на GitHub Pages"
     ],
-    "lines": 102,
+    "lines": 104,
     "snippet": "Проект похода **Фанские горы, кольцо Чимтарги, 06–16.09.2026**: офлайн-гид"
    },
    "keywords": [
@@ -112,16 +112,16 @@
     "route_app",
     "мастер",
     "генерации",
-    "kml"
+    "scripts"
    ],
    "part_numbers": []
   },
   {
    "path": "ROADMAP.md",
    "ext": ".md",
-   "size": 7923,
-   "sha1": "2c1cb70a6e3d8afe67c96a4053db3fac2acc9713",
-   "mtime": 1795554501,
+   "size": 8889,
+   "sha1": "508f4ec9f66b1b8c75c1d30467c03fd77dcc54b2",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "ROADMAP.md — план развития по модулям (route_app)",
@@ -131,9 +131,10 @@
      "Модуль «Фотоотчёт»",
      "Модуль «Отчёт» (после похода)",
      "Модуль «Обучение»",
-     "Инфраструктура"
+     "Инфраструктура",
+     "Мониторинг билетов (tickets, 2026-11-29)"
     ],
-    "lines": 81,
+    "lines": 91,
     "snippet": "Легенда: ✅ готово · 🚧 в работе · ⏳ отложено (причина) · ⬜ план"
    },
    "keywords": [
@@ -142,11 +143,11 @@
     "json",
     "llm",
     "osm",
+    "через",
     "html",
     "отложено",
-    "гида",
-    "overpass",
-    "проверен"
+    "маршрута",
+    "гида"
    ],
    "part_numbers": [
     "F10",
@@ -157,9 +158,9 @@
   {
    "path": "USER_GUIDE.md",
    "ext": ".md",
-   "size": 23753,
-   "sha1": "8747c0a7cab15029bf93fd458863483af557786e",
-   "mtime": 1795554501,
+   "size": 24015,
+   "sha1": "05a1371f998e0da42841c39f6df72c1273d48fba",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "USER_GUIDE.md — как пользоваться мастером генерации маршрутов",
@@ -202,7 +203,7 @@
    "ext": ".html",
    "size": 22113,
    "sha1": "3a267649c6f10bf0a63b1f704992e508c49b2cbb",
-   "mtime": 1795545745,
+   "mtime": 1795546373,
    "outline": {
     "headings": [],
     "lines": 257,
@@ -227,7 +228,7 @@
    "ext": ".html",
    "size": 28347,
    "sha1": "3e72052381936796121ceddb2259f0979651ac73",
-   "mtime": 1795545745,
+   "mtime": 1795546373,
    "outline": {
     "headings": [],
     "lines": 340,
@@ -255,7 +256,7 @@
    "ext": ".html",
    "size": 27902,
    "sha1": "37bdf4442c676389526dbaed3625f4be79411be5",
-   "mtime": 1795545745,
+   "mtime": 1795546373,
    "outline": {
     "headings": [],
     "lines": 339,
@@ -282,7 +283,7 @@
    "ext": ".html",
    "size": 92402,
    "sha1": "13849e4c8807e22d24ec7d8d2d699406ae63c024",
-   "mtime": 1795545778,
+   "mtime": 1795546373,
    "outline": {
     "headings": [],
     "lines": 767,
@@ -310,7 +311,7 @@
    "ext": ".html",
    "size": 37725,
    "sha1": "873d1043c528147c0e92860eb0478b32f599ab81",
-   "mtime": 1795545745,
+   "mtime": 1795546373,
    "outline": {
     "headings": [],
     "lines": 415,
@@ -337,7 +338,7 @@
    "ext": ".html",
    "size": 27681,
    "sha1": "27350ce3d6aa26fa4525dee3c0ecbd0081da5ca4",
-   "mtime": 1795545745,
+   "mtime": 1795546373,
    "outline": {
     "headings": [],
     "lines": 355,
@@ -360,16 +361,16 @@
   {
    "path": "guides.json",
    "ext": ".json",
-   "size": 775,
-   "sha1": "590e58c1c8e1a4889e49a9b5171d2780d075a0f0",
-   "mtime": 1795552644
+   "size": 758,
+   "sha1": "99c136163486d8eff939c9a145f032110666a6d7",
+   "mtime": 1795545898
   },
   {
    "path": "route_app/AGENTS.md",
    "ext": ".md",
-   "size": 12993,
-   "sha1": "847e2b901c24d58cf1fa9166c1953782f2404de5",
-   "mtime": 1795554501,
+   "size": 13274,
+   "sha1": "4c95666ae9c05ed697d4cfe377474be65e44ab6f",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "AGENTS.md — инструкции для Kimi Code",
@@ -384,15 +385,15 @@
      "Чеклист снаряжения (LighterPack-методика, F12)",
      "Заметки по среде"
     ],
-    "lines": 129,
+    "lines": 131,
     "snippet": "Ты — кодовый агент Kimi Code. Проект строит приложение, которое по программе похода"
    },
    "keywords": [
     "scripts",
     "python3",
     "json",
-    "gpx",
     "маршрут",
+    "gpx",
     "points",
     "без",
     "projects",
@@ -407,9 +408,9 @@
   {
    "path": "route_app/CLAUDE.md",
    "ext": ".md",
-   "size": 12257,
-   "sha1": "fc73a59ae43c79c0a4b5098ff787ea4ff8f5a8d9",
-   "mtime": 1795554501,
+   "size": 12435,
+   "sha1": "60dd2a2781cdafb820782c3c3d281a19d1f7fd8e",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "CLAUDE.md — инструкции для Claude Code",
@@ -422,7 +423,7 @@
      "Поток работы над фичей",
      "Git-процесс (постоянное правило)"
     ],
-    "lines": 121,
+    "lines": 122,
     "snippet": "Ты работаешь над приложением, которое по программе похода (PDF), GPX-треку и датам"
    },
    "keywords": [
@@ -445,9 +446,9 @@
   {
    "path": "route_app/CODE_GUIDE.md",
    "ext": ".md",
-   "size": 29215,
-   "sha1": "f0eb3585d1d9eeb5f9d6ee7231978a4001fc02e3",
-   "mtime": 1795554662,
+   "size": 29480,
+   "sha1": "d47b382f4db25edb66998e5d1d51e3d0db76c884",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "CODE_GUIDE.md — справочник функций",
@@ -477,11 +478,11 @@
      "`scripts/research.py`",
      "`scripts/sources.py`",
      "`scripts/test_regression.py`",
+     "`scripts/test_tickets.py`",
      "`scripts/tts_audioguide.py`",
-     "`scripts/weather.py`",
-     "`webapp.py`"
+     "`scripts/weather.py`"
     ],
-    "lines": 429,
+    "lines": 434,
     "snippet": "Генерируется из кода (`python3 scripts/make_code_guide.py` из route_app/) —"
    },
    "keywords": [
@@ -506,9 +507,9 @@
   {
    "path": "route_app/examples/Фанские_горы/Гид_Фанские_горы_06-16.09.2026.md",
    "ext": ".md",
-   "size": 124545,
-   "sha1": "205562d0cd9d074b8d0e9179b345b9134703a7d9",
-   "mtime": 1791360729,
+   "size": 125225,
+   "sha1": "e32a0bae1f911e9f4ae87aff9394a67d264b3d6f",
+   "mtime": 1795366387,
    "outline": {
     "headings": [
      "ПУТЕВОДИТЕЛЬ: Фанские горы — кольцо Чимтарги (пеший горный поход)",
@@ -566,9 +567,9 @@
   {
    "path": "route_app/examples/Фанские_горы/СТАТУС_Фанские_горы.md",
    "ext": ".md",
-   "size": 15783,
-   "sha1": "71efb58e6d55a43ca13bcc17ff700e5e1decb5ca",
-   "mtime": 1795545888,
+   "size": 15838,
+   "sha1": "dcf1f9ca4eefaa4afe16c55f5bdaf40a793e471d",
+   "mtime": 1795546373,
    "outline": {
     "headings": [
      "СТАТУС проекта: Фанские горы — кольцо Чимтарги (передаточный снимок)",
@@ -601,30 +602,30 @@
   {
    "path": "route_app/examples/Фанские_горы/Фанские_горы_ФАКТ_треки_с_часов.gpx",
    "ext": ".gpx",
-   "size": 277106,
-   "sha1": "71c4582eec551d7c23ca3c971ce71696e8d2df1f",
-   "mtime": 1791792549
+   "size": 279948,
+   "sha1": "b23d0a060aafbc1ad790033c921bab6278564070",
+   "mtime": 1795366387
   },
   {
    "path": "route_app/examples/Фанские_горы/Фанские_горы_Чимтарга_GoogleEarth.kml",
    "ext": ".kml",
-   "size": 48329,
-   "sha1": "919ff6fecf417c5c3384b531df3a255c0cdd5aef",
-   "mtime": 1791360729
+   "size": 49691,
+   "sha1": "73fd668edf4df73b7b8f8286ca474941d9e982ea",
+   "mtime": 1795366387
   },
   {
    "path": "route_app/examples/Фанские_горы/Фанские_горы_Чимтарга_трек.gpx",
    "ext": ".gpx",
-   "size": 1041828,
-   "sha1": "9c400280329d4c7177d22f7c830e013ce1e66065",
-   "mtime": 1791360729
+   "size": 1041927,
+   "sha1": "7e10221a010ce4accbe5f6e8873bdc648989534c",
+   "mtime": 1795366387
   },
   {
    "path": "route_app/requirements-web.txt",
    "ext": ".txt",
-   "size": 96,
-   "sha1": "5da7f0f9ef7bf70927d33c2bd348d4f0ca3df304",
-   "mtime": 1791372893,
+   "size": 103,
+   "sha1": "fb2673f03135bce933347deb56397a3e878e2f01",
+   "mtime": 1795366387,
    "outline": {
     "headings": [],
     "lines": 8,
@@ -646,7 +647,7 @@
    "ext": ".py",
    "size": 21773,
    "sha1": "ec5e89a6c0f2be450714506c0be2b5d895d4ce92",
-   "mtime": 1795436250,
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "sha1_file",
@@ -689,9 +690,9 @@
   {
    "path": "route_app/scripts/budget.py",
    "ext": ".py",
-   "size": 5187,
-   "sha1": "0b26024ab76b1903074ba3a60da723495b75c878",
-   "mtime": 1795436231,
+   "size": 5302,
+   "sha1": "0c10ce13ea2974f701526449ada99dbcfda91802",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "load_currency_module",
@@ -718,9 +719,9 @@
   {
    "path": "route_app/scripts/build_gpx_from_osm.py",
    "ext": ".py",
-   "size": 4345,
-   "sha1": "be0811965d2a2fd67bb6f7e9b42c9466ee766ac8",
-   "mtime": 1795436030,
+   "size": 4443,
+   "sha1": "e41e7d35b871d1b018d02b2a0ba077003270dcbe",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "parse_osm",
@@ -746,9 +747,9 @@
   {
    "path": "route_app/scripts/check_links.py",
    "ext": ".py",
-   "size": 3125,
-   "sha1": "7a7d489cc0b157ea7203ffcb7cedaff1e2293f1f",
-   "mtime": 1795436091,
+   "size": 3198,
+   "sha1": "36ea733e06e196ac8c948a33157e7cf679758239",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "internal_links",
@@ -774,9 +775,9 @@
   {
    "path": "route_app/scripts/color_route_by_days.py",
    "ext": ".py",
-   "size": 7740,
-   "sha1": "f5c6ab5a85b2692af3aaf13756549990311af00e",
-   "mtime": 1791360729,
+   "size": 7961,
+   "sha1": "271d931ed8a37c1a4f34f5c3355fda9966fd0418",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "parse_gpx",
@@ -803,9 +804,9 @@
   {
    "path": "route_app/scripts/currency.py",
    "ext": ".py",
-   "size": 4101,
-   "sha1": "f43c4adfec492c2c0d8faddc717ac967fe0ec6d5",
-   "mtime": 1795437868,
+   "size": 4192,
+   "sha1": "7c5fd110bec57e21f507204e2e12a1eb25509c14",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "fetch_rates",
@@ -833,9 +834,9 @@
   {
    "path": "route_app/scripts/daylight.py",
    "ext": ".py",
-   "size": 6682,
-   "sha1": "626e80757247cd8e31ac2f9bbfb3b9443cc496a5",
-   "mtime": 1791372861,
+   "size": 6811,
+   "sha1": "e9f444fc95e4bf4d5fd6c5a490aca530c254109d",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "tz_offset",
@@ -864,9 +865,9 @@
   {
    "path": "route_app/scripts/fetch_osm_gpx.py",
    "ext": ".py",
-   "size": 3418,
-   "sha1": "b2c30ec88b74601dbcaa1eb08633c2bf947bb2d4",
-   "mtime": 1795436659,
+   "size": 3498,
+   "sha1": "f95fd85a34b4d5781728922c07a77a03aa8e31a1",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "fetch_relation",
@@ -893,9 +894,9 @@
   {
    "path": "route_app/scripts/first_aid.py",
    "ext": ".py",
-   "size": 9552,
-   "sha1": "a4e7c308e85568401f93b3dc586258551bec37c6",
-   "mtime": 1791372723,
+   "size": 9695,
+   "sha1": "d6f902171dc5bf0c24e30002fe508fd79bb72cc1",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "build_checklist",
@@ -924,9 +925,9 @@
   {
    "path": "route_app/scripts/gear.py",
    "ext": ".py",
-   "size": 6669,
-   "sha1": "a4ff9163855fd9497cef5beaf57ccafeabcbff16",
-   "mtime": 1791792626,
+   "size": 6800,
+   "sha1": "b69fb50542b6527c352c536eefb81e03666b37a6",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "load_items",
@@ -959,7 +960,7 @@
    "ext": ".py",
    "size": 6868,
    "sha1": "76d204feb448e37618fe3088f02d472a871830c4",
-   "mtime": 1791314779,
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "haversine",
@@ -991,9 +992,9 @@
   {
    "path": "route_app/scripts/hike_report.py",
    "ext": ".py",
-   "size": 51256,
-   "sha1": "7ad4853c9fb28410071825b8c6fa1ea87411f7cf",
-   "mtime": 1791494042,
+   "size": 52296,
+   "sha1": "9af716dd89340c12903ce8a0af9e97e682cb806f",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "_dms_to_deg",
@@ -1042,9 +1043,9 @@
   {
    "path": "route_app/scripts/import_audioguide.py",
    "ext": ".py",
-   "size": 4342,
-   "sha1": "d54e53a909734337fa4d40c058fb1acadcab7d4b",
-   "mtime": 1795435375,
+   "size": 4429,
+   "sha1": "f40ba1b608665e38f81d843bb09b4793d1a863e1",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "norm",
@@ -1071,7 +1072,7 @@
    "ext": ".py",
    "size": 24986,
    "sha1": "d545b5997fb1aec94846e38a2aab58affb9f9c5e",
-   "mtime": 1795438402,
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "load_config",
@@ -1109,9 +1110,9 @@
   {
    "path": "route_app/scripts/make_checklist.py",
    "ext": ".py",
-   "size": 10995,
-   "sha1": "ee311dff15839d52e7a95a8e251d13123a85d6f8",
-   "mtime": 1795544054,
+   "size": 11226,
+   "sha1": "898ae9986b438aa643b0e9ec518763b9959bdde3",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "esc_html",
@@ -1138,9 +1139,9 @@
   {
    "path": "route_app/scripts/make_code_guide.py",
    "ext": ".py",
-   "size": 3542,
-   "sha1": "36f0278d1ffe66d3a1d6a0847766012e9b7d400c",
-   "mtime": 1791493730,
+   "size": 3620,
+   "sha1": "e60fe82ab90e7977d514b4f476789e5e5bfc49a4",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "docline",
@@ -1167,9 +1168,9 @@
   {
    "path": "route_app/scripts/make_guide_html.py",
    "ext": ".py",
-   "size": 14824,
-   "sha1": "7af352dd9d84266b3b24973ac214d049e0128ed0",
-   "mtime": 1795545762,
+   "size": 15106,
+   "sha1": "d602d4aa4b02d7ebc622d17e63f2d347b6d0aff3",
+   "mtime": 1795546427,
    "outline": {
     "symbols": [
      "load_gpx_analyze",
@@ -1201,7 +1202,7 @@
    "ext": ".py",
    "size": 3135,
    "sha1": "327c1537c9362772bd6e4d281968bb73861236a3",
-   "mtime": 1791314779,
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "esc",
@@ -1229,7 +1230,7 @@
    "ext": ".py",
    "size": 6129,
    "sha1": "4fcb81d44cc6c6f2cba367a5f9b3e4f57af81913",
-   "mtime": 1791314779,
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "load_track",
@@ -1258,9 +1259,9 @@
   {
    "path": "route_app/scripts/make_report.py",
    "ext": ".py",
-   "size": 12872,
-   "sha1": "78e1524a2e5460af946827c39e00a92e2acad36f",
-   "mtime": 1791488027,
+   "size": 13134,
+   "sha1": "a70483d181975ff3b24f47cdc28b5db8a666c29a",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "hav",
@@ -1293,9 +1294,9 @@
   {
    "path": "route_app/scripts/make_status.py",
    "ext": ".py",
-   "size": 6823,
-   "sha1": "e014eaa810609d82d0b667b696b14e19af28ec8f",
-   "mtime": 1791316158,
+   "size": 6961,
+   "sha1": "cdb289af63dfd8a2a1e6ef5e6a349befbf55a9c3",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "scan",
@@ -1324,9 +1325,9 @@
   {
    "path": "route_app/scripts/photo_marks.py",
    "ext": ".py",
-   "size": 9235,
-   "sha1": "b8745962090b04e6d00ae5f4487279804cd19523",
-   "mtime": 1791486590,
+   "size": 9414,
+   "sha1": "dbe890321f3abf0708aec9f5f257f7c5632d5aee",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "xesc",
@@ -1356,9 +1357,9 @@
   {
    "path": "route_app/scripts/photo_sort.py",
    "ext": ".py",
-   "size": 12563,
-   "sha1": "d050444f352e1c7f901379b639ec2b783b19bd59",
-   "mtime": 1795544087,
+   "size": 12813,
+   "sha1": "a4b8cc3406a43801b069cdc58604896efa7e92a8",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "haversine",
@@ -1390,9 +1391,9 @@
   {
    "path": "route_app/scripts/read_program.py",
    "ext": ".py",
-   "size": 8308,
-   "sha1": "aa535c6c05ebc60bd81e2779bf96608e6b0baeba",
-   "mtime": 1791318366,
+   "size": 8473,
+   "sha1": "772378356d80acd88d3736cdd6b31458a5dbef34",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "extract_text",
@@ -1419,9 +1420,9 @@
   {
    "path": "route_app/scripts/research.py",
    "ext": ".py",
-   "size": 9544,
-   "sha1": "98e9cf81022dd7d10caf9d525c7e950753645b56",
-   "mtime": 1791488686,
+   "size": 9749,
+   "sha1": "bbf32fc56d3d349ce9ae51359e00ae847b1a6447",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "get_json",
@@ -1452,9 +1453,9 @@
   {
    "path": "route_app/scripts/sources.py",
    "ext": ".py",
-   "size": 4180,
-   "sha1": "0636b1f9e61d1a109d754243e04e719607df7dfd",
-   "mtime": 1795545510,
+   "size": 4266,
+   "sha1": "9501e005fcd00560e22969108e8c3a1f72263cad",
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "collect",
@@ -1480,9 +1481,9 @@
   {
    "path": "route_app/scripts/test_regression.py",
    "ext": ".py",
-   "size": 6850,
-   "sha1": "3f5257bb74285ebc7794197b5f72aa61d99c4347",
-   "mtime": 1791488704,
+   "size": 6971,
+   "sha1": "3b61577b540de8b29f2f21faaa5d99e6e95a9d9f",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "check",
@@ -1506,11 +1507,317 @@
    "part_numbers": []
   },
   {
+   "path": "route_app/scripts/test_tickets.py",
+   "ext": ".py",
+   "size": 6877,
+   "sha1": "5da2e9c465d96e78859dad903254263bf33e8954",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "TestVacation",
+     "test_",
+     "test_",
+     "test_",
+     "test_",
+     "test_",
+     "test_",
+     "TestDeeplinks",
+     "test_",
+     "test_",
+     "TestStorage",
+     "test_"
+    ],
+    "lines": 123
+   },
+   "keywords": [
+    "self",
+    "date",
+    "def",
+    "варианты",
+    "import",
+    "assertequal",
+    "vacation",
+    "path",
+    "конфиг_японии",
+    "tmp"
+   ],
+   "part_numbers": [
+    "E402"
+   ]
+  },
+  {
+   "path": "route_app/scripts/tickets/__init__.py",
+   "ext": ".py",
+   "size": 1712,
+   "sha1": "310f3d48e02a97012634ef64fd63701e9e0e189f",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [],
+    "lines": 25
+   },
+   "keywords": [
+    "tickets",
+    "routes",
+    "цен",
+    "python",
+    "route",
+    "japan",
+    "env",
+    "маршрут",
+    "цены",
+    "google"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/__main__.py",
+   "ext": ".py",
+   "size": 7545,
+   "sha1": "ed8dcd02810c6c4baf20382b67ae30537570e91b",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "_",
+     "cmd_vacation",
+     "_",
+     "_",
+     "cmd_check",
+     "cmd_report",
+     "_",
+     "main"
+    ],
+    "lines": 149
+   },
+   "keywords": [
+    "конфиг",
+    "import",
+    "print",
+    "sys",
+    "report",
+    "return",
+    "предложения",
+    "отчёт",
+    "def",
+    "vacation"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/adapters/__init__.py",
+   "ext": ".py",
+   "size": 3900,
+   "sha1": "6d219e90ce732f9b30c6041089bf28f0ed611874",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [],
+    "lines": 74
+   },
+   "keywords": [
+    "имя",
+    "adapters",
+    "list",
+    "import",
+    "str",
+    "предложение",
+    "def",
+    "env",
+    "цены",
+    "только"
+   ],
+   "part_numbers": [
+    "E402",
+    "F401"
+   ]
+  },
+  {
+   "path": "route_app/scripts/tickets/adapters/deeplinks.py",
+   "ext": ".py",
+   "size": 4086,
+   "sha1": "6d370e0ee37fc7264e847d0484cf3ad9251d2f29",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "Deeplinks",
+     "_"
+    ],
+    "lines": 67
+   },
+   "keywords": [
+    "вылет",
+    "возврат",
+    "ссылки",
+    "aviasales",
+    "конфиг",
+    "google",
+    "даты",
+    "self",
+    "пункт",
+    "flights"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/adapters/serpapi.py",
+   "ext": ".py",
+   "size": 4878,
+   "sha1": "1a874bacf22039dd3be95b1b8f41446dd976f44a",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "Serpapi",
+     "_"
+    ],
+    "lines": 88
+   },
+   "keywords": [
+    "serpapi",
+    "конфиг",
+    "вылет",
+    "возврат",
+    "flights",
+    "import",
+    "цены",
+    "self",
+    "цена",
+    "urllib"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/adapters/travelpayouts.py",
+   "ext": ".py",
+   "size": 5605,
+   "sha1": "8436222e691bb7c14e7e09faf2b0bfefa17bfbab",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "Travelpayouts",
+     "_"
+    ],
+    "lines": 91
+   },
+   "keywords": [
+    "цены",
+    "конфиг",
+    "месяц",
+    "цена",
+    "self",
+    "iata",
+    "возврат",
+    "месяца",
+    "import",
+    "вылет"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/config.py",
+   "ext": ".py",
+   "size": 8199,
+   "sha1": "725573dcbc3eb39c15403c6fe6b49321ef9721e1",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "_"
+    ],
+    "lines": 155
+   },
+   "keywords": [
+    "город",
+    "iata",
+    "дом",
+    "дата",
+    "сырьё",
+    "get",
+    "окно_возврата",
+    "date",
+    "yaml",
+    "праздники"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/report.py",
+   "ext": ".py",
+   "size": 6898,
+   "sha1": "51b80b4d912b17d181050431608a9c52b947b3ad",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "_"
+    ],
+    "lines": 114
+   },
+   "keywords": [
+    "append",
+    "линии",
+    "конфиг",
+    "none",
+    "вариант",
+    "трансфер",
+    "предложения",
+    "пометки",
+    "вылет",
+    "возврат"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/storage.py",
+   "ext": ".py",
+   "size": 3987,
+   "sha1": "777bc366770105d229d6596c6eb707a62d76d0ca",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [
+     "_"
+    ],
+    "lines": 79
+   },
+   "keywords": [
+    "каталог",
+    "снимок",
+    "предложения",
+    "история",
+    "json",
+    "path",
+    "файл",
+    "return",
+    "def",
+    "dict"
+   ],
+   "part_numbers": []
+  },
+  {
+   "path": "route_app/scripts/tickets/vacation.py",
+   "ext": ".py",
+   "size": 7289,
+   "sha1": "be4b0dac3c298ecc4c376cb045a4bbc20f56849a",
+   "mtime": 1795949044,
+   "outline": {
+    "symbols": [],
+    "lines": 116
+   },
+   "keywords": [
+    "вылет",
+    "возврат",
+    "конфиг",
+    "варианты",
+    "день",
+    "отпуска",
+    "праздники",
+    "вечерний",
+    "дней",
+    "date"
+   ],
+   "part_numbers": []
+  },
+  {
    "path": "route_app/scripts/tts_audioguide.py",
    "ext": ".py",
    "size": 3501,
    "sha1": "78c5e3f1c0e785985bd3ce00bbdbb5af02b2c905",
-   "mtime": 1791370327,
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "probe_duration"
@@ -1534,9 +1841,9 @@
   {
    "path": "route_app/scripts/weather.py",
    "ext": ".py",
-   "size": 13632,
-   "sha1": "634f17335f82e3774df52eb7896e12b3f2d5e51a",
-   "mtime": 1791315723,
+   "size": 13893,
+   "sha1": "c8e4c5c2ddff87c10917c32714cf3502bbd2d473",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [
      "fetch",
@@ -1570,9 +1877,9 @@
   {
    "path": "route_app/web_app.py",
    "ext": ".py",
-   "size": 197,
-   "sha1": "0d11e9e608fb1addeff49b20318c6a2faf35fe32",
-   "mtime": 1791363405,
+   "size": 203,
+   "sha1": "db25ec5174996ca216528f6fb44cf41a6316d9a9",
+   "mtime": 1795366387,
    "outline": {
     "symbols": [],
     "lines": 7
@@ -1596,7 +1903,7 @@
    "ext": ".py",
    "size": 41321,
    "sha1": "221c717bbf2c5f75590c61be99e7c9106b875dd7",
-   "mtime": 1795545510,
+   "mtime": 1795546373,
    "outline": {
     "symbols": [
      "route_config",
@@ -1662,9 +1969,9 @@
   {
    "path": "route_app/wizard.html",
    "ext": ".html",
-   "size": 108926,
-   "sha1": "acf603df04ea1ea14682b8c54eccd56d03fe41ef",
-   "mtime": 1795554647,
+   "size": 110487,
+   "sha1": "98a65da3ffb3e28b17a2a456c19f2797e5e3759f",
+   "mtime": 1795949044,
    "outline": {
     "headings": [],
     "lines": 1562,
@@ -1693,9 +2000,9 @@
   {
    "path": "route_app/ИНСТРУКЦИЯ_фотоотчёт.md",
    "ext": ".md",
-   "size": 17477,
-   "sha1": "a8fcbe0a9c7fb9aa4f2ac95432594df3c9a3dc11",
-   "mtime": 1791494101,
+   "size": 17756,
+   "sha1": "423796752c6ced1c36c12c43901728eaf25b4b73",
+   "mtime": 1795366387,
    "outline": {
     "headings": [
      "Инструкция: отчёт о походе из фото и видео",
@@ -1734,7 +2041,7 @@
    "ext": ".md",
    "size": 9526,
    "sha1": "f1fa9094a8891f5306defb55e48a4c787c3cffe1",
-   "mtime": 1791792578,
+   "mtime": 1795366387,
    "outline": {
     "headings": [
      "ТЗ: Приложение «Генератор путеводителей горных походов»",
@@ -1771,16 +2078,16 @@
   {
    "path": "route_app/запуск_мастера.bat",
    "ext": ".bat",
-   "size": 240,
-   "sha1": "4613a81311062fc86a987382ca72f769d6c531e4",
-   "mtime": 1791363405
+   "size": 249,
+   "sha1": "a0d4247a22b5ed0dd3412caccec91545b7f91402",
+   "mtime": 1795366387
   },
   {
    "path": "routes/japan/AGENTS.md",
    "ext": ".md",
    "size": 21559,
    "sha1": "99ff55fb49c663d9ba95b7e3794b87701fc12447",
-   "mtime": 1795555139,
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "AGENTS.md — маршрут «Япония» (routes/japan/)",
@@ -1823,9 +2130,9 @@
   {
    "path": "routes/japan/CONTEXT.md",
    "ext": ".md",
-   "size": 15556,
-   "sha1": "9a53a44f5251e8a501fa2443ed575d268218d680",
-   "mtime": 1795555139,
+   "size": 17143,
+   "sha1": "a106d047138687be2bc438a34397bf4d21b0e4b9",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "CONTEXT.md — маршрут «Япония» (единственный операционный снимок)",
@@ -1836,20 +2143,20 @@
      "Ссылки",
      "Замечания"
     ],
-    "lines": 178,
+    "lines": 195,
     "snippet": "Обновлён: 2026-11-24. Поддерживается по `routes/japan/AGENTS.md` §13."
    },
    "keywords": [
     "фудзи",
     "routes",
     "japan",
-    "github",
     "data",
+    "github",
     "make_site",
     "mp3",
-    "generated",
     "json",
-    "только"
+    "route_app",
+    "дней"
    ],
    "part_numbers": [
     "D-001",
@@ -1877,9 +2184,9 @@
   {
    "path": "routes/japan/DECISIONS.md",
    "ext": ".md",
-   "size": 7172,
-   "sha1": "e21337a3022dc6197bbbedfa715a00e1d0d1b516",
-   "mtime": 1795552644,
+   "size": 7088,
+   "sha1": "8bc3355fe08c1bd2186de1d98a78da1f3767d35e",
+   "mtime": 1795374327,
    "outline": {
     "headings": [
      "DECISIONS.md — маршрут «Япония»"
@@ -1922,9 +2229,9 @@
   {
    "path": "routes/japan/SOURCES.md",
    "ext": ".md",
-   "size": 14284,
-   "sha1": "642c7d3f86ee2183f5774c5d516a4273bee851fc",
-   "mtime": 1795552644,
+   "size": 14225,
+   "sha1": "e065a3dbe49af21dc3cdd373d0fceebf4f046a93",
+   "mtime": 1795385106,
    "outline": {
     "headings": [
      "SOURCES.md — реестр источников маршрута «Япония»",
@@ -1971,9 +2278,9 @@
   {
    "path": "routes/japan/TASKS/T-001.md",
    "ext": ".md",
-   "size": 949,
-   "sha1": "4220e3627c45f3cef53da0b9618ada7dd3bc90c4",
-   "mtime": 1795552644,
+   "size": 932,
+   "sha1": "b46cc0e646f70ef5a691d1bb4174f0302567da22",
+   "mtime": 1795366735,
    "outline": {
     "headings": [
      "T-001 — Файловая система управления, ветка, Atlas",
@@ -2003,9 +2310,9 @@
   {
    "path": "routes/japan/TASKS/T-002.md",
    "ext": ".md",
-   "size": 1226,
-   "sha1": "4aaaa4b9c4b5873c95ce50d4972687c0cf9baa5b",
-   "mtime": 1795552644,
+   "size": 1208,
+   "sha1": "46ecb22e080dbe173c79f5c8bd94c4b6fec25c35",
+   "mtime": 1795367397,
    "outline": {
     "headings": [
      "T-002 — Аудит скриптов движка на региональные параметры",
@@ -2038,9 +2345,9 @@
   {
    "path": "routes/japan/TASKS/T-003.md",
    "ext": ".md",
-   "size": 1836,
-   "sha1": "1ffb97c2a84716766f98eff53d3964ae6451dee0",
-   "mtime": 1795552644,
+   "size": 1810,
+   "sha1": "c03ceee50fed027c399bf35d7077c70df941d7e3",
+   "mtime": 1795369379,
    "outline": {
     "headings": [
      "T-003 — Исследование официальных источников",
@@ -2079,9 +2386,9 @@
   {
    "path": "routes/japan/TASKS/T-004.md",
    "ext": ".md",
-   "size": 2358,
-   "sha1": "7cdf7d0c3cf854edde7c4eca05c564d0deddc34c",
-   "mtime": 1795552644,
+   "size": 2325,
+   "sha1": "0b3ddf2a0b192266fdc58aedac1b0a5bfafbd3ae",
+   "mtime": 1795369379,
    "outline": {
     "headings": [
      "T-004 — GPX Накахэти и Yoshida: сбор и анализ",
@@ -2117,9 +2424,9 @@
   {
    "path": "routes/japan/TASKS/T-005.md",
    "ext": ".md",
-   "size": 5101,
-   "sha1": "87a4de7d2f6b8639ee0d228fb7c0eb66e0f25841",
-   "mtime": 1795552644,
+   "size": 5041,
+   "sha1": "79679590ebaacd9a57cfcb8d0caee517ad12a902",
+   "mtime": 1795381832,
    "outline": {
     "headings": [
      "T-005 — Вертикальный срез: день 6 (Цугизакура → Хонгу)",
@@ -2156,9 +2463,9 @@
   {
    "path": "routes/japan/TASKS/T-006.md",
    "ext": ".md",
-   "size": 5006,
-   "sha1": "fe609eaefc691942fa7f4ac04b66731527eb24d0",
-   "mtime": 1795552644,
+   "size": 4938,
+   "sha1": "89da784564baacdfdc21af3168d8d30375c6e52f",
+   "mtime": 1795387903,
    "outline": {
     "headings": [
      "T-006 — Наполнение маршрута, KML, ICS, чеклист, аудиогид",
@@ -2196,9 +2503,9 @@
   {
    "path": "routes/japan/TASKS/T-007.md",
    "ext": ".md",
-   "size": 4893,
-   "sha1": "6b8f9fa90facbd031644df43316b661301a32220",
-   "mtime": 1795552644,
+   "size": 4825,
+   "sha1": "58c32110bbeaf2e9af819a3514dca8beeec5b9a3",
+   "mtime": 1795389088,
    "outline": {
     "headings": [
      "T-007 — Проверка и приватная публикация",
@@ -2235,28 +2542,35 @@
    "ext": ".json",
    "size": 35133,
    "sha1": "2df74c2e60e34ff2634bd52ed4c1b3b225bc2b22",
-   "mtime": 1795552644
+   "mtime": 1795390131
   },
   {
    "path": "routes/japan/config/route.yaml",
    "ext": ".yaml",
-   "size": 4214,
-   "sha1": "858643f0eee66290cd15eeeaf1907b0a45d5c8cd",
-   "mtime": 1795552644
+   "size": 4147,
+   "sha1": "d0a1c39e491e1bc3fda00e00011d0f39faff9dc8",
+   "mtime": 1795366654
+  },
+  {
+   "path": "routes/japan/config/tickets.yaml",
+   "ext": ".yaml",
+   "size": 2509,
+   "sha1": "1d7b4fa3c3a4530c502b8e6234765bbf35999034",
+   "mtime": 1795949044
   },
   {
    "path": "routes/japan/data/_chain.json",
    "ext": ".json",
    "size": 9945,
    "sha1": "fd4b729b4f9ff87a46d67762f12c994db356b9a4",
-   "mtime": 1795552644
+   "mtime": 1795382634
   },
   {
    "path": "routes/japan/data/budget.py",
    "ext": ".py",
-   "size": 6476,
-   "sha1": "e2be0f86389dd1f105694870550d182d300225e7",
-   "mtime": 1795552644,
+   "size": 6378,
+   "sha1": "095dfb266bfad5f595858efb99ac9fc7a0dbd563",
+   "mtime": 1795384457,
    "outline": {
     "symbols": [
      "main"
@@ -2292,9 +2606,9 @@
   {
    "path": "routes/japan/data/build_gpx_from_osm.py",
    "ext": ".py",
-   "size": 4443,
-   "sha1": "e41e7d35b871d1b018d02b2a0ba077003270dcbe",
-   "mtime": 1795552644,
+   "size": 4345,
+   "sha1": "be0811965d2a2fd67bb6f7e9b42c9466ee766ac8",
+   "mtime": 1795368387,
    "outline": {
     "symbols": [
      "parse_osm",
@@ -2320,9 +2634,9 @@
   {
    "path": "routes/japan/data/check_links.py",
    "ext": ".py",
-   "size": 1875,
-   "sha1": "30f4018362e4419277c003ac3312a881bd69c6f2",
-   "mtime": 1795552644,
+   "size": 1834,
+   "sha1": "d98f1ac8f9bb266e20c13729ca513251626689ed",
+   "mtime": 1795388398,
    "outline": {
     "symbols": [],
     "lines": 42
@@ -2347,44 +2661,44 @@
   {
    "path": "routes/japan/data/checklist.json",
    "ext": ".json",
-   "size": 4646,
-   "sha1": "f4514ced55ff830f6478812c347a2adc054a6782",
-   "mtime": 1795552644
+   "size": 4582,
+   "sha1": "57474d6b6bc8b2714a5216b520a7f13208706208",
+   "mtime": 1795384390
   },
   {
    "path": "routes/japan/data/day5_takijiri_tsugizakura.gpx",
    "ext": ".gpx",
    "size": 52105,
    "sha1": "160eca6f563b97120673e07cf3e2798d212de1a4",
-   "mtime": 1795552644
+   "mtime": 1795370866
   },
   {
    "path": "routes/japan/data/day6_tsugizakura_hongu.gpx",
    "ext": ".gpx",
    "size": 56856,
    "sha1": "5493cf06f4c80bd143118555ef93d29e2f40a3a2",
-   "mtime": 1795552644
+   "mtime": 1795370866
   },
   {
    "path": "routes/japan/data/day7_hongu_koguchi.gpx",
    "ext": ".gpx",
    "size": 23371,
    "sha1": "69673a119407fd83df1e80324b50e4b08c5ba23b",
-   "mtime": 1795552644
+   "mtime": 1795382659
   },
   {
    "path": "routes/japan/data/events.json",
    "ext": ".json",
-   "size": 5080,
-   "sha1": "1f329be5a2e777481b4cf6d3217d2f6dd630c214",
-   "mtime": 1795552644
+   "size": 4999,
+   "sha1": "23dc9e4b83018e47b6c9eb9e23986d1ae81ac67b",
+   "mtime": 1795384345
   },
   {
    "path": "routes/japan/data/fetch_osm_gpx.py",
    "ext": ".py",
-   "size": 2902,
-   "sha1": "efde702d0a010556e998d82ed9f7a1d23c916ad1",
-   "mtime": 1795552644,
+   "size": 2829,
+   "sha1": "657be2e7c160d9b17f44c6bf52e68cee4dc24a3e",
+   "mtime": 1795367699,
    "outline": {
     "symbols": [
      "fetch_relation",
@@ -2411,9 +2725,9 @@
   {
    "path": "routes/japan/data/fetch_points_day5.py",
    "ext": ".py",
-   "size": 4237,
-   "sha1": "953e06809bb35c0824127731ab976750b0fddf5d",
-   "mtime": 1795552644,
+   "size": 4145,
+   "sha1": "e06a0aca6cb6fe4153cb49e0bb05ce47cba65858",
+   "mtime": 1795382369,
    "outline": {
     "symbols": [
      "nominatim",
@@ -2442,9 +2756,9 @@
   {
    "path": "routes/japan/data/fetch_points_day6.py",
    "ext": ".py",
-   "size": 5013,
-   "sha1": "2a49490c3d1d1642edcc40f5cf376ba76aeededc",
-   "mtime": 1795552644,
+   "size": 4909,
+   "sha1": "2b626b521c11f7c22f16c4d3834bd019f5dde016",
+   "mtime": 1795370970,
    "outline": {
     "symbols": [
      "nominatim",
@@ -2473,9 +2787,9 @@
   {
    "path": "routes/japan/data/fetch_points_day7.py",
    "ext": ".py",
-   "size": 4439,
-   "sha1": "508c129fbada310a46026fe918bf0975cc395eb5",
-   "mtime": 1795552644,
+   "size": 4340,
+   "sha1": "9a298282b3aa456060f4bfe7b2e5999855f1ce9b",
+   "mtime": 1795383708,
    "outline": {
     "symbols": [
      "nominatim",
@@ -2504,9 +2818,9 @@
   {
    "path": "routes/japan/data/fetch_points_fuji.py",
    "ext": ".py",
-   "size": 4192,
-   "sha1": "f2487abb48eb967078079a03c2af0af7b0ca037f",
-   "mtime": 1795552644,
+   "size": 4099,
+   "sha1": "7219a288f11d0a2fa1f913ddbe46db3f7ec348e5",
+   "mtime": 1795383804,
    "outline": {
     "symbols": [
      "nominatim",
@@ -2534,37 +2848,37 @@
   {
    "path": "routes/japan/data/fuji_area2.osm",
    "ext": ".osm",
-   "size": 2782353,
-   "sha1": "79868377d2515ec8db3c0116bf7c370adf5ca397",
-   "mtime": 1795552644
+   "size": 2750275,
+   "sha1": "c8580953136a245ee248a51409d7c16fa949b95c",
+   "mtime": 1795369050
   },
   {
    "path": "routes/japan/data/fuji_kawaguchiko_osm.gpx",
    "ext": ".gpx",
    "size": 25497,
    "sha1": "912337ad223342d08558cd477af3612da382795f",
-   "mtime": 1795552644
+   "mtime": 1795369112
   },
   {
    "path": "routes/japan/data/fuji_yoshida_final.gpx",
    "ext": ".gpx",
    "size": 28508,
    "sha1": "25db15b234674a8898086af57c12640430516c44",
-   "mtime": 1795552644
+   "mtime": 1795369229
   },
   {
    "path": "routes/japan/data/fuji_yoshida_osm.gpx",
    "ext": ".gpx",
-   "size": 21024,
-   "sha1": "262175b6058809e9eebc9737e4239f4506602177",
-   "mtime": 1795552644
+   "size": 20604,
+   "sha1": "5cbb02db4d2977c41485f91967d1425dca0e729b",
+   "mtime": 1795367815
   },
   {
    "path": "routes/japan/data/icons.py",
    "ext": ".py",
-   "size": 10852,
-   "sha1": "dba20967a764e6dd9426a39b22b6f7a1306a39d6",
-   "mtime": 1795552720,
+   "size": 10676,
+   "sha1": "40d28687451c4c6f820878aebd90321ba7a3698e",
+   "mtime": 1795549127,
    "outline": {
     "symbols": [
      "classify",
@@ -2597,37 +2911,37 @@
   {
    "path": "routes/japan/data/kawaguchiko_full.osm",
    "ext": ".osm",
-   "size": 93504,
-   "sha1": "613c2b5c592c8fb36ef1230907d2ed84e8bf7d5a",
-   "mtime": 1795552644
+   "size": 92459,
+   "sha1": "149977fae19a83d3f1f4ad78c2151bd5b3fee412",
+   "mtime": 1795369105
   },
   {
    "path": "routes/japan/data/kogumotori_full.json",
    "ext": ".json",
    "size": 24903,
    "sha1": "93ec524418475201206843cab15803a2e473166f",
-   "mtime": 1795552644
+   "mtime": 1795382594
   },
   {
    "path": "routes/japan/data/kogumotori_osm.gpx",
    "ext": ".gpx",
    "size": 24039,
    "sha1": "5095a8febe0e8f182b19d9bca103d024c942879c",
-   "mtime": 1795552644
+   "mtime": 1795382616
   },
   {
    "path": "routes/japan/data/kumano_area.osm",
    "ext": ".osm",
-   "size": 5956213,
-   "sha1": "48eb772eefa800e75ee0d73ea6fbc5a0c70b7d1b",
-   "mtime": 1795552644
+   "size": 5888320,
+   "sha1": "fc9096cba1736498f70ba3ec22e1153c43867e60",
+   "mtime": 1795370932
   },
   {
    "path": "routes/japan/data/make_day_guides.py",
    "ext": ".py",
-   "size": 7607,
-   "sha1": "f65ab3a3e502cbc0d96ce06a7dfb495c40a55c47",
-   "mtime": 1795552644,
+   "size": 7445,
+   "sha1": "232d082ac5f25d372de819c72fee7add1792e71c",
+   "mtime": 1795384110,
    "outline": {
     "symbols": [
      "track_stats",
@@ -2660,9 +2974,9 @@
   {
    "path": "routes/japan/data/make_index.py",
    "ext": ".py",
-   "size": 7855,
-   "sha1": "355170e6c4e6e36d389b293856358629ea1f319f",
-   "mtime": 1795552720,
+   "size": 7698,
+   "sha1": "c15a1f3bcc54e8fa7f44d7a3326e6f6a53363801",
+   "mtime": 1795548697,
    "outline": {
     "symbols": [
      "_css_",
@@ -2691,9 +3005,9 @@
   {
    "path": "routes/japan/data/make_manifest.py",
    "ext": ".py",
-   "size": 6049,
-   "sha1": "e6f42557aa73460a861723c8b8c4bb8f9ff67c93",
-   "mtime": 1795552644,
+   "size": 5926,
+   "sha1": "cc4aa6eb7172e88e9441c492115e823e00dfaf1b",
+   "mtime": 1795545865,
    "outline": {
     "symbols": [
      "_",
@@ -2722,9 +3036,9 @@
   {
    "path": "routes/japan/data/make_pages_html.py",
    "ext": ".py",
-   "size": 3606,
-   "sha1": "5c795bd9fab89587caa211fa761d07908c9a6c09",
-   "mtime": 1795552720,
+   "size": 3527,
+   "sha1": "2fd5007f16695858140cc3e94b75e4a79d960938",
+   "mtime": 1795548652,
    "outline": {
     "symbols": [
      "h1_of",
@@ -2752,9 +3066,9 @@
   {
    "path": "routes/japan/data/make_route_kml.py",
    "ext": ".py",
-   "size": 3221,
-   "sha1": "6320a3deae5193c865e031c21b2108fa1e0b7b11",
-   "mtime": 1795552644,
+   "size": 3156,
+   "sha1": "28b90d1d0f57635cb1b8337a73e5fcc1974ec571",
+   "mtime": 1795384302,
    "outline": {
     "symbols": [
      "main"
@@ -2778,9 +3092,9 @@
   {
    "path": "routes/japan/data/make_site.py",
    "ext": ".py",
-   "size": 8570,
-   "sha1": "05b0c8d4c97fafa0ecfc1f01a130139c125ecf53",
-   "mtime": 1795552720,
+   "size": 8411,
+   "sha1": "6738ce21f1e51a5b64eb57aa1d86765586f6e34b",
+   "mtime": 1795548729,
    "outline": {
     "symbols": [
      "main"
@@ -2809,9 +3123,9 @@
   {
    "path": "routes/japan/data/make_wikiloc.py",
    "ext": ".py",
-   "size": 22180,
-   "sha1": "e366e3d95442c42a5f34e60738e75c78dd496703",
-   "mtime": 1795552644,
+   "size": 21851,
+   "sha1": "699935bfe3356f9e82cedf521e473ca2e9685a2c",
+   "mtime": 1795389619,
    "outline": {
     "symbols": [
      "_gpx_analyze",
@@ -2844,63 +3158,121 @@
    "ext": ".gpx",
    "size": 99092,
    "sha1": "b65c7a73a242ae6f35a8d7e850c6a38a57269251",
-   "mtime": 1795552644
+   "mtime": 1795369220
   },
   {
    "path": "routes/japan/data/nakahechi_full.osm",
    "ext": ".osm",
-   "size": 380092,
-   "sha1": "413c7ee4489e6959b072742790ac321667aed6ef",
-   "mtime": 1795552644
+   "size": 375531,
+   "sha1": "5c46c4f7951142cbd0fee66a55d6fc6012aaf06c",
+   "mtime": 1795368360
   },
   {
    "path": "routes/japan/data/nakahechi_osm.gpx",
    "ext": ".gpx",
    "size": 95926,
    "sha1": "dcce14cd76441c6f0346300afd5cf52e3d57e7da",
-   "mtime": 1795552644
+   "mtime": 1795368395
   },
   {
    "path": "routes/japan/data/points_day5.json",
    "ext": ".json",
    "size": 1180,
    "sha1": "810724842e6747915d0269cb107d6d5c28459d5f",
-   "mtime": 1795552644
+   "mtime": 1795382384
   },
   {
    "path": "routes/japan/data/points_day6.json",
    "ext": ".json",
    "size": 1802,
    "sha1": "a4c05e0af21f6c959128877ca08326e81249b27c",
-   "mtime": 1795552644
+   "mtime": 1795370998
   },
   {
    "path": "routes/japan/data/points_day7.json",
    "ext": ".json",
    "size": 1377,
    "sha1": "6d551aa8ca24cc53b09171304249af55042f0fc8",
-   "mtime": 1795552644
+   "mtime": 1795383715
   },
   {
    "path": "routes/japan/data/points_fuji.json",
    "ext": ".json",
    "size": 1059,
    "sha1": "2a7984079930cbdd32a965f56bf48be021d7addd",
-   "mtime": 1795552644
+   "mtime": 1795383812
   },
   {
    "path": "routes/japan/data/points_route.json",
    "ext": ".json",
-   "size": 985,
-   "sha1": "dfa638c75804e3571f4efbbc22754152203cacac",
-   "mtime": 1795552644
+   "size": 971,
+   "sha1": "d966d5691f8195985dc2c0ac4f8ff03bb7e81b96",
+   "mtime": 1795384163
+  },
+  {
+   "path": "routes/japan/data/prices/history.json",
+   "ext": ".json",
+   "size": 11495,
+   "sha1": "bb1677185e41fa6ab3fb28c6ebd8e51edcc066da",
+   "mtime": 1795949044
+  },
+  {
+   "path": "routes/japan/data/prices/отчёт-2026-11-29.md",
+   "ext": ".md",
+   "size": 6100,
+   "sha1": "d58e101f6524656df780ec8338001e9f61c612aa",
+   "mtime": 1795949044,
+   "outline": {
+    "headings": [
+     "Билеты: Минск → Токио",
+     "Оптимум отпуска",
+     "Цены",
+     "Ссылки поиска"
+    ],
+    "lines": 44,
+    "snippet": "Снимок 29.11.2026 · окна: прилёт 01.09–02.09, возврат 10.09–12.09"
+   },
+   "keywords": [
+    "google",
+    "flights",
+    "https",
+    "www",
+    "aviasales",
+    "com",
+    "travel",
+    "tyo",
+    "search",
+    "msq"
+   ],
+   "part_numbers": [
+    "MOW010927TYO100927",
+    "MOW010927TYO110927",
+    "MOW010927TYO120927",
+    "MOW310827TYO100927",
+    "MOW310827TYO110927",
+    "MOW310827TYO120927",
+    "MSQ010927TYO100927",
+    "MSQ010927TYO110927",
+    "MSQ010927TYO120927",
+    "MSQ310827TYO100927",
+    "MSQ310827TYO110927",
+    "MSQ310827TYO120927",
+    "VNO010927TYO100927",
+    "VNO010927TYO110927",
+    "VNO010927TYO120927",
+    "VNO310827TYO100927",
+    "VNO310827TYO110927",
+    "VNO310827TYO120927",
+    "WAW010927TYO100927",
+    "WAW010927TYO110927"
+   ]
   },
   {
    "path": "routes/japan/data/process_tracks.py",
    "ext": ".py",
-   "size": 6607,
-   "sha1": "bec24e457684c4421a8b2d7906c3411eb6a32758",
-   "mtime": 1795552644,
+   "size": 6486,
+   "sha1": "8ea2a62eebee6309e8e1ac3d374cbc673a72b597",
+   "mtime": 1795369184,
    "outline": {
     "symbols": [
      "load_points",
@@ -2928,9 +3300,9 @@
   {
    "path": "routes/japan/data/split_days.py",
    "ext": ".py",
-   "size": 2839,
-   "sha1": "2c39e3f8d9fae6bb6edcf750b65d043a6f55c87d",
-   "mtime": 1795552644,
+   "size": 2781,
+   "sha1": "2779b5b97d0f3323b722ce4f416c9b1486bb1b82",
+   "mtime": 1795370859,
    "outline": {
     "symbols": [
      "write_gpx",
@@ -2960,9 +3332,9 @@
   {
    "path": "routes/japan/data/stress_audioguide.py",
    "ext": ".py",
-   "size": 7771,
-   "sha1": "621f17e47099374d80ecae178ad38507a6b59025",
-   "mtime": 1795552644,
+   "size": 7624,
+   "sha1": "068f1ac965faadd26f78fced0b4f03715430e135",
+   "mtime": 1795390100,
    "outline": {
     "symbols": [
      "_",
@@ -2989,9 +3361,9 @@
   {
    "path": "routes/japan/data/track-stats.md",
    "ext": ".md",
-   "size": 3682,
-   "sha1": "68c0d5f62df0bfa971aaa29f0a5c91c672150560",
-   "mtime": 1795552644,
+   "size": 3631,
+   "sha1": "5800c3d0c5ad57b6b3ffe8a17d4878aa3fa30aed",
+   "mtime": 1795369317,
    "outline": {
     "headings": [
      "Контрольные числа треков (вычислено кодом, 2026-11-22)",
@@ -3023,9 +3395,9 @@
   {
    "path": "routes/japan/data/tts_ru_audioguide.py",
    "ext": ".py",
-   "size": 7087,
-   "sha1": "6bf0d0817172a9a0f572204eb3dab5bfa5306f94",
-   "mtime": 1795552644,
+   "size": 6954,
+   "sha1": "09d89b5b5312004d6fe39c4f1fae3c8c001d883f",
+   "mtime": 1795388193,
    "outline": {
     "symbols": [
      "_",
@@ -3057,14 +3429,14 @@
    "ext": ".json",
    "size": 79844,
    "sha1": "166a71d589484828c10f8eadcc5a58b09c9ae94a",
-   "mtime": 1795552644
+   "mtime": 1795368252
   },
   {
    "path": "routes/japan/data/Климат.md",
    "ext": ".md",
    "size": 8589,
    "sha1": "8c7ae4079283a6547a5d9aa851b9af584f08fcfb",
-   "mtime": 1795552644,
+   "mtime": 1795384206,
    "outline": {
     "headings": [
      "Погода (2027-09-02 — 2027-09-10)",
@@ -3103,7 +3475,7 @@
    "ext": ".md",
    "size": 1051,
    "sha1": "686c20476ae5d5df9bf120b4bfd5af0089fd25ca",
-   "mtime": 1795552644,
+   "mtime": 1795384173,
    "outline": {
     "headings": [
      "Световой день и ночное небо (2027-09-02 — 2027-09-10)"
@@ -3130,14 +3502,14 @@
    "ext": ".json",
    "size": 29020,
    "sha1": "d2fd429384e6b586891e7dcd418b834f3bcd7cc0",
-   "mtime": 1795552644
+   "mtime": 1795384206
   },
   {
    "path": "routes/japan/generated/slice-day1/выходные/Гид.html",
    "ext": ".html",
    "size": 11378,
    "sha1": "2d6c18bea3e3a55c7b2fadb169179c18a615a67c",
-   "mtime": 1795552720,
+   "mtime": 1795549140,
    "outline": {
     "headings": [],
     "lines": 156,
@@ -3168,7 +3540,7 @@
    "ext": ".md",
    "size": 3218,
    "sha1": "ccdd7b3d7130af81624e3d8c4fd1cb5e350ff493",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 1 · Токио · прилёт",
@@ -3204,28 +3576,28 @@
    "ext": ".json",
    "size": 1813,
    "sha1": "8b027bb7bb6f31e71ff5e3dd8023f809efce76cb",
-   "mtime": 1795552644
+   "mtime": 1795546772
   },
   {
    "path": "routes/japan/generated/slice-day2/входные/texts.json",
    "ext": ".json",
    "size": 3481,
    "sha1": "54667dac993047007197427b9a0b18153b3282e1",
-   "mtime": 1795552644
+   "mtime": 1795390106
   },
   {
    "path": "routes/japan/generated/slice-day2/входные/track.gpx",
    "ext": ".gpx",
    "size": 28508,
    "sha1": "25db15b234674a8898086af57c12640430516c44",
-   "mtime": 1795552644
+   "mtime": 1795546772
   },
   {
    "path": "routes/japan/generated/slice-day2/выходные/Гид.html",
    "ext": ".html",
    "size": 34244,
    "sha1": "fb8ac384350c2de1854a6a669872f6dc96e87b90",
-   "mtime": 1795552720,
+   "mtime": 1795549140,
    "outline": {
     "headings": [],
     "lines": 279,
@@ -3265,7 +3637,7 @@
    "ext": ".md",
    "size": 6712,
    "sha1": "7a7693b3d6b6f19a0f6c489b74c6fdb0601163ef",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 2 · Фудзи · 5-я станция → хижина 8-й станции",
@@ -3310,28 +3682,28 @@
    "ext": ".mp3",
    "size": 294480,
    "sha1": "8aa341bb4890fb047f2f407babc7e1f0262f20fd",
-   "mtime": 1795552644
+   "mtime": 1795390946
   },
   {
    "path": "routes/japan/generated/slice-day2/выходные/аудио/02 — Хижины 8-й станции.mp3",
    "ext": ".mp3",
    "size": 279792,
    "sha1": "79ccdca4aece5c817321121075b9172be2901b80",
-   "mtime": 1795552644
+   "mtime": 1795390345
   },
   {
    "path": "routes/japan/generated/slice-day2/выходные/аудио/03 — Вершина и горайко.mp3",
    "ext": ".mp3",
    "size": 262368,
    "sha1": "5532a7cc6769f0094876c32a711af813736713c6",
-   "mtime": 1795552644
+   "mtime": 1795391835
   },
   {
    "path": "routes/japan/generated/slice-day3/выходные/Гид.html",
    "ext": ".html",
    "size": 11583,
    "sha1": "06024ab5759fbbddcb65c112793b11b33bc3fbe6",
-   "mtime": 1795552720,
+   "mtime": 1795549140,
    "outline": {
     "headings": [],
     "lines": 158,
@@ -3365,7 +3737,7 @@
    "ext": ".md",
    "size": 3555,
    "sha1": "08f92c162ae7efde16492fdea82830e4c6e55928",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 3 · Фудзи · рассвет и спуск → Киото",
@@ -3404,7 +3776,7 @@
    "ext": ".html",
    "size": 10614,
    "sha1": "e5c55832add2d20b0ccbaced8559580587846a05",
-   "mtime": 1795552720,
+   "mtime": 1795549140,
    "outline": {
     "headings": [],
     "lines": 150,
@@ -3435,7 +3807,7 @@
    "ext": ".md",
    "size": 2518,
    "sha1": "de599cb53238417710a7fc2175db7cf67b6cfd5f",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 4 · Киото (полдня) → экспресс Куросио → Кии-Танабэ",
@@ -3470,28 +3842,28 @@
    "ext": ".json",
    "size": 2191,
    "sha1": "b773b8aa72fd3f49cd7716344710e389a3ae024e",
-   "mtime": 1795552644
+   "mtime": 1795546772
   },
   {
    "path": "routes/japan/generated/slice-day5/входные/texts.json",
    "ext": ".json",
    "size": 9706,
    "sha1": "22d7c43989d4d51bbba1d980bb0d1968f2f56435",
-   "mtime": 1795552644
+   "mtime": 1795384949
   },
   {
    "path": "routes/japan/generated/slice-day5/входные/track.gpx",
    "ext": ".gpx",
    "size": 52105,
    "sha1": "160eca6f563b97120673e07cf3e2798d212de1a4",
-   "mtime": 1795552644
+   "mtime": 1795546772
   },
   {
    "path": "routes/japan/generated/slice-day5/выходные/Гид.html",
    "ext": ".html",
    "size": 29918,
    "sha1": "7bade46ebca30a78984fe0455323b87410c629db",
-   "mtime": 1795552720,
+   "mtime": 1795549140,
    "outline": {
     "headings": [],
     "lines": 287,
@@ -3530,7 +3902,7 @@
    "ext": ".md",
    "size": 6575,
    "sha1": "cca93d33c1a6f632b2fed360e72fe1324fca33f8",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 5 · Такидзири → Такахара → Цугизакура · Кумано Кодо Накахэти",
@@ -3574,70 +3946,70 @@
    "ext": ".mp3",
    "size": 396288,
    "sha1": "5fbad94cded65a48822c9fee6b85747aac6f5494",
-   "mtime": 1795552644
+   "mtime": 1795386866
   },
   {
    "path": "routes/japan/generated/slice-day5/выходные/аудио/02 — Тайнай-кугури.mp3",
    "ext": ".mp3",
    "size": 389808,
    "sha1": "e5237643f1ebb43510b9202f3ad5360bb569f1e3",
-   "mtime": 1795552644
+   "mtime": 1795386904
   },
   {
    "path": "routes/japan/generated/slice-day5/выходные/аудио/03 — Такахара.mp3",
    "ext": ".mp3",
    "size": 379152,
    "sha1": "1529c04c563ecd93c6a6f0aeea8d9a151cdda61e",
-   "mtime": 1795552644
+   "mtime": 1795385983
   },
   {
    "path": "routes/japan/generated/slice-day5/выходные/аудио/04 — Гюба-додзи.mp3",
    "ext": ".mp3",
    "size": 384192,
    "sha1": "59a0ac90c560b00fb32fce81284cb704c26df104",
-   "mtime": 1795552644
+   "mtime": 1795386054
   },
   {
    "path": "routes/japan/generated/slice-day5/выходные/аудио/05 — Чикатацию.mp3",
    "ext": ".mp3",
    "size": 370224,
    "sha1": "9b1ee269050506978b11f99c25ab80e762bbd4dd",
-   "mtime": 1795552644
+   "mtime": 1795386959
   },
   {
    "path": "routes/japan/generated/slice-day5/выходные/аудио/06 — Цугизакура-одзи.mp3",
    "ext": ".mp3",
    "size": 381024,
    "sha1": "a26133ae5114563ee3e8dbd11e14de32f4b87268",
-   "mtime": 1795552644
+   "mtime": 1795387694
   },
   {
    "path": "routes/japan/generated/slice-day6/входные/points.json",
    "ext": ".json",
    "size": 1802,
    "sha1": "a4c05e0af21f6c959128877ca08326e81249b27c",
-   "mtime": 1795552644
+   "mtime": 1795371056
   },
   {
    "path": "routes/japan/generated/slice-day6/входные/texts.json",
    "ext": ".json",
    "size": 14472,
    "sha1": "8ab41b8bdc3321e8d2f4dc6acddacd35a218f41e",
-   "mtime": 1795552644
+   "mtime": 1795376940
   },
   {
    "path": "routes/japan/generated/slice-day6/входные/track.gpx",
    "ext": ".gpx",
    "size": 56856,
    "sha1": "5493cf06f4c80bd143118555ef93d29e2f40a3a2",
-   "mtime": 1795552644
+   "mtime": 1795371056
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/Гид.html",
    "ext": ".html",
    "size": 34128,
    "sha1": "982039794efecb097b5d01f564539f6c607cdc17",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 393,
@@ -3676,9 +4048,9 @@
   {
    "path": "routes/japan/generated/slice-day6/выходные/Гид.md",
    "ext": ".md",
-   "size": 7936,
-   "sha1": "2336be90d21dda85f8bad557a7419e0f8899b085",
-   "mtime": 1795552644,
+   "size": 7837,
+   "sha1": "fd11913126005ec586ed04bb3599ba587f62270d",
+   "mtime": 1795374025,
    "outline": {
     "headings": [
      "День 6 · Цугизакура → Хонгу · Кумано Кодо Накахэти",
@@ -3723,91 +4095,91 @@
    "ext": ".mp3",
    "size": 419760,
    "sha1": "3c78bf35775b1250715d0c682f310e951ff7f1eb",
-   "mtime": 1795552644
+   "mtime": 1795380908
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/02 — Инохана-одзи.mp3",
    "ext": ".mp3",
    "size": 360288,
    "sha1": "6029428e567ba1433d23ee3798a9a509848b1aa7",
-   "mtime": 1795552644
+   "mtime": 1795378757
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/03 — Хоссиммон-одзи.mp3",
    "ext": ".mp3",
    "size": 360000,
    "sha1": "0bee658349ef362ca40dac2cb5e25ce63ab7196f",
-   "mtime": 1795552644
+   "mtime": 1795380670
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/04 — Мидзуноми-одзи.mp3",
    "ext": ".mp3",
    "size": 362880,
    "sha1": "a198a60274cf35b67700e40b18e7d0f7357304cc",
-   "mtime": 1795552644
+   "mtime": 1795380410
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/05 — Фусиогами-одзи.mp3",
    "ext": ".mp3",
    "size": 367200,
    "sha1": "83946caea74c000d8c106c41987a89a1baf7870c",
-   "mtime": 1795552644
+   "mtime": 1795381130
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/06 — Сангэн-дзяя.mp3",
    "ext": ".mp3",
    "size": 371376,
    "sha1": "2b6105ab680c3b7519f7b5ada87d76ab14daa43c",
-   "mtime": 1795552644
+   "mtime": 1795379723
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/07 — Кумано Хонгу-тайся.mp3",
    "ext": ".mp3",
    "size": 371952,
    "sha1": "40432c1f5ddd9c4a3b19683a0a0b456dd49d67cf",
-   "mtime": 1795552644
+   "mtime": 1795377808
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/08 — Оюнохара.mp3",
    "ext": ".mp3",
    "size": 367920,
    "sha1": "e29f6e4cef0b87e7a513c1b945ca264f147c0454",
-   "mtime": 1795552644
+   "mtime": 1795378192
   },
   {
    "path": "routes/japan/generated/slice-day6/выходные/аудио/09 — Юноминэ-онсэн.mp3",
    "ext": ".mp3",
    "size": 396000,
    "sha1": "dddcadd998063d52ea456495657382dade56e30a",
-   "mtime": 1795552644
+   "mtime": 1795381461
   },
   {
    "path": "routes/japan/generated/slice-day7/входные/points.json",
    "ext": ".json",
    "size": 2345,
    "sha1": "47078d6cccc2a31a2c2b197167a8c394496fe15f",
-   "mtime": 1795552644
+   "mtime": 1795546772
   },
   {
    "path": "routes/japan/generated/slice-day7/входные/texts.json",
    "ext": ".json",
    "size": 10075,
    "sha1": "470251de3a0cf56ce7090987ef9617051080a495",
-   "mtime": 1795552644
+   "mtime": 1795384949
   },
   {
    "path": "routes/japan/generated/slice-day7/входные/track.gpx",
    "ext": ".gpx",
    "size": 23371,
    "sha1": "69673a119407fd83df1e80324b50e4b08c5ba23b",
-   "mtime": 1795552644
+   "mtime": 1795546772
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/Гид.html",
    "ext": ".html",
    "size": 35257,
    "sha1": "7314799f4b70c11545331a626d43edf253fe62e3",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 306,
@@ -3848,7 +4220,7 @@
    "ext": ".md",
    "size": 7510,
    "sha1": "24e42c5273f5fc2854c86d823dc2fc65066a017e",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 7 · Когумотори-гоэ · Хонгу → Когути → Кацуура",
@@ -3894,56 +4266,56 @@
    "ext": ".mp3",
    "size": 384624,
    "sha1": "789cb4ef168ce2bfa596a7dcc61dc549f6f09593",
-   "mtime": 1795552644
+   "mtime": 1795386623
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/аудио/02 — Мацухата-дзяя.mp3",
    "ext": ".mp3",
    "size": 329184,
    "sha1": "e8443be254c9b0aa9659d11d2554994fcb526909",
-   "mtime": 1795552644
+   "mtime": 1795385662
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/аудио/03 — Хяккэн-гура.mp3",
    "ext": ".mp3",
    "size": 333648,
    "sha1": "d90cdce654e17f57b764a5549377d518e0bfb17b",
-   "mtime": 1795552644
+   "mtime": 1795387045
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/аудио/04 — Сай-но-Кавара Дзидзо.mp3",
    "ext": ".mp3",
    "size": 328032,
    "sha1": "41ef904952815a9f6f7438cf52574df9fabc6cc3",
-   "mtime": 1795552644
+   "mtime": 1795387316
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/аудио/05 — Исидо-дзяя.mp3",
    "ext": ".mp3",
    "size": 317232,
    "sha1": "8ff8831a833294fdfd47fa84201b0f5bd742a19f",
-   "mtime": 1795552644
+   "mtime": 1795387130
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/аудио/06 — Сакура-дзяя.mp3",
    "ext": ".mp3",
    "size": 344160,
    "sha1": "1859e43b1d71979138d947d2e8b85fa6e1e6dc7c",
-   "mtime": 1795552644
+   "mtime": 1795386244
   },
   {
    "path": "routes/japan/generated/slice-day7/выходные/аудио/07 — Когути.mp3",
    "ext": ".mp3",
    "size": 348768,
    "sha1": "fb25730ca3180d2d214f826bad2140cc9306cfe6",
-   "mtime": 1795552644
+   "mtime": 1795386335
   },
   {
    "path": "routes/japan/generated/slice-day8/выходные/Гид.html",
    "ext": ".html",
    "size": 11452,
    "sha1": "e045269c54ccf827ee780c2b4ef32f3710ee3d02",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 151,
@@ -3977,7 +4349,7 @@
    "ext": ".md",
    "size": 3211,
    "sha1": "b4cb9c4282ffc1a29f70aef1e242963165ac8e70",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 8 · Нати и Сингу → переезд в Осаку",
@@ -4015,7 +4387,7 @@
    "ext": ".html",
    "size": 9028,
    "sha1": "9aaa57ef65977877d17598cf0f0ab72ad651ef57",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 143,
@@ -4042,7 +4414,7 @@
    "ext": ".md",
    "size": 1660,
    "sha1": "c8b3439eafc77b0fbea294f19b197f8c7fcbcccc",
-   "mtime": 1795552644,
+   "mtime": 1795546772,
    "outline": {
     "headings": [
      "День 9 · Осака · вылет из Кансая",
@@ -4074,7 +4446,7 @@
    "ext": ".html",
    "size": 14819,
    "sha1": "69963500047284dc7afae6905f143808390a8d95",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 270,
@@ -4106,9 +4478,9 @@
   {
    "path": "routes/japan/generated/Бронирования.md",
    "ext": ".md",
-   "size": 5668,
-   "sha1": "7cae0bcd093977cdff221b076e5e655cfb7b2dc2",
-   "mtime": 1795552644,
+   "size": 5626,
+   "sha1": "784b83e4efae4e20f3df62220794fa53420dd020",
+   "mtime": 1795390298,
    "outline": {
     "headings": [
      "Список бронирований · Япония 02–10.09.2027",
@@ -4148,7 +4520,7 @@
    "ext": ".html",
    "size": 15649,
    "sha1": "b8dda6aab75e14a2a2768315c595fb5569fd09dc",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 272,
@@ -4187,7 +4559,7 @@
    "ext": ".md",
    "size": 3912,
    "sha1": "309af3ec3601219eaf2f27652f0d0a6a0f4324e5",
-   "mtime": 1795552644,
+   "mtime": 1795384467,
    "outline": {
     "headings": [
      "Бюджет маршрута Японии (02–10.09.2027)",
@@ -4230,7 +4602,7 @@
    "ext": ".html",
    "size": 10908,
    "sha1": "50811c96cc876bc9c080cf4d1f65ddaf2946bfd7",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 128,
@@ -4255,7 +4627,7 @@
    "ext": ".html",
    "size": 16309,
    "sha1": "109d95f6a326b3234929b5b5dca33e5ec0048ad6",
-   "mtime": 1795552720,
+   "mtime": 1795549141,
    "outline": {
     "headings": [],
     "lines": 169,
@@ -4281,9 +4653,9 @@
   {
    "path": "routes/japan/generated/Источники.md",
    "ext": ".md",
-   "size": 8034,
-   "sha1": "511cf60289cf42e9d06482d8c2990c74d89ba71f",
-   "mtime": 1795552644,
+   "size": 7964,
+   "sha1": "01c29a101985bdf2ec6610091dda58a8be63e811",
+   "mtime": 1795413634,
    "outline": {
     "headings": [
      "Источники · Япония 02–10.09.2027",
@@ -4319,7 +4691,7 @@
    "ext": ".html",
    "size": 14803,
    "sha1": "2226b5aef31d3c29b9b5565313fa1db3e8152c88",
-   "mtime": 1795552720,
+   "mtime": 1795546893,
    "outline": {
     "headings": [],
     "lines": 208,
@@ -4346,7 +4718,7 @@
    "ext": ".md",
    "size": 5720,
    "sha1": "46d6fad47c28eb3440174a03cb0da92c5fb76e7a",
-   "mtime": 1795552644,
+   "mtime": 1795389630,
    "outline": {
     "headings": [
      "Wikiloc-черновик: Фудзи (3776 м): Yoshida Trail, 5-я станция → вершина с ночёвкой",
@@ -4378,7 +4750,7 @@
    "ext": ".md",
    "size": 6298,
    "sha1": "8660dd325e2bcbbc4453c8c431598f1d33c9e81d",
-   "mtime": 1795552644,
+   "mtime": 1795389630,
    "outline": {
     "headings": [
      "Wikiloc-черновик: Кумано Кодо (Накахэти, день 1): Такидзири → Такахара → Цугизакура",
@@ -4410,7 +4782,7 @@
    "ext": ".md",
    "size": 5434,
    "sha1": "43880af955b4e46b42d4785a23a19929aeaaf735",
-   "mtime": 1795552644,
+   "mtime": 1795389630,
    "outline": {
     "headings": [
      "Wikiloc-черновик: Кумано Кодо (Накахэти, день 2): Цугизакура → Хонгу (Юноминэ-онсэн)",
@@ -4442,7 +4814,7 @@
    "ext": ".md",
    "size": 6151,
    "sha1": "84b9510b72308366b134b6a909aa7c7966f3caaf",
-   "mtime": 1795552644,
+   "mtime": 1795389630,
    "outline": {
     "headings": [
      "Wikiloc-черновик: Кумано Кодо: перевал Когумотори-гоэ («малое облако»), Хонгу → Когути",
@@ -4474,28 +4846,28 @@
    "ext": ".json",
    "size": 7331,
    "sha1": "3c0a3f7f4e9bb739ce054f169507f6faf8e09b84",
-   "mtime": 1795552720
+   "mtime": 1795549141
   },
   {
    "path": "routes/japan/generated/маршрут.ics",
    "ext": ".ics",
    "size": 7484,
    "sha1": "474d8732766de82ff914a3eb0dbd8e6d46d1760b",
-   "mtime": 1795552644
+   "mtime": 1795384360
   },
   {
    "path": "routes/japan/generated/маршрут.kml",
    "ext": ".kml",
    "size": 73178,
    "sha1": "2df997a421023ae1881963adacf0c467f4f3305d",
-   "mtime": 1795552644
+   "mtime": 1795384310
   },
   {
    "path": "routes/japan/research/engine-audit.md",
    "ext": ".md",
-   "size": 5071,
-   "sha1": "3641e282e7ebfd1e471d17a1024c787696623f53",
-   "mtime": 1795552644,
+   "size": 5015,
+   "sha1": "d821223b5df7d863b41cc7a70db9e7c03da0c1a5",
+   "mtime": 1795367183,
    "outline": {
     "headings": [
      "Аудит движка KIMIK3 на региональные параметры (T-002)",
@@ -4530,9 +4902,9 @@
   {
    "path": "routes/japan/research/points-facts.md",
    "ext": ".md",
-   "size": 18391,
-   "sha1": "8d37e6819273f3e69d0a2c1ec5bb9ba4dd7ceb66",
-   "mtime": 1795552644,
+   "size": 18209,
+   "sha1": "bf37ecc00c171e265567bb7891532859fcaa84d6",
+   "mtime": 1795367347,
    "outline": {
     "headings": [
      "Интересные факты по точкам маршрута (сырьё для разбивки по дням)",
@@ -4592,7 +4964,7 @@
    "ext": ".py",
    "size": 23425,
    "sha1": "84f1137244389ca10fad5531c73693d0dd53d75b",
-   "mtime": 1795555174,
+   "mtime": 1795949044,
    "outline": {
     "symbols": [
      "sha1_file",
@@ -4636,9 +5008,9 @@
   {
    "path": "templates/Викилок_форма_отчёта.md",
    "ext": ".md",
-   "size": 4980,
-   "sha1": "bd7a011179a8e9e9a98bd70cd8d974bf07f85b69",
-   "mtime": 1795552644,
+   "size": 4904,
+   "sha1": "ee7b1d91ad45e4e46389d5c7e434d03a2862af4e",
+   "mtime": 1795389373,
    "outline": {
     "headings": [
      "Форма отчёта для Wikiloc — шаблон",
@@ -4670,7 +5042,7 @@
    "ext": ".md",
    "size": 51437,
    "sha1": "20417fce246041f86589144d35aac9e757a5d647",
-   "mtime": 1795554526,
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "Инструкция: генерация путеводителя горного пешего похода (+ HTML-версия + аудиогид)",
@@ -4718,9 +5090,9 @@
   {
    "path": "Промт_TrackFourge_доступ_к_гидам.md",
    "ext": ".md",
-   "size": 9049,
-   "sha1": "d8038382cfcd82609af1187cd497d359c9756c86",
-   "mtime": 1795554596,
+   "size": 9159,
+   "sha1": "dd0576b034cfa4c6bf16b6dbb1b3fdae0d7b61e7",
+   "mtime": 1795949044,
    "outline": {
     "headings": [
      "Промт для Kimi Code — Trek Fourge: библиотека путешествий",

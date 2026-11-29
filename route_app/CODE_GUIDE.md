@@ -316,6 +316,11 @@ _test_regression.py — регрессия на эталоне «Фанские 
 - `run(script)` — —
 - `main()` — —
 
+## `scripts/test_tickets.py`
+_test_tickets.py — тесты модуля мониторинга билетов (tickets/)._
+
+- `конфиг_японии(tmp)` — Синтетический конфиг с реальными окнами Японии-2027.
+
 ## `scripts/tts_audioguide.py`
 _tts_audioguide.py — генерация аудиогида mp3 через edge-tts с контролем качества._
 

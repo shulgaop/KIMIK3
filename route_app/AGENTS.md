@@ -105,6 +105,8 @@ python3 scripts/test_regression.py                                        # ре
 python3 scripts/hike_report.py /папка/фото   # гео-фото-отчёт: видео, DJI, офлайн-карта
 python3 scripts/color_route_by_days.py track.gpx out.kml        # трек по дням (из таймстемпов)
 python3 scripts/tts_audioguide.py texts.json out/ --rate -5%    # аудиогид
+python3 -m tickets --route <каталог routes/маршрут> vacation     # оптимум отпуска по окнам билетов
+python3 -m tickets --route <каталог routes/маршрут> check        # опрос цен → история, отчёт, email
 python3 webapp.py                                               # веб-мастер + обучение
 ```
 

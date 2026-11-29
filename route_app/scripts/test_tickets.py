@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""test_tickets.py — тесты модуля мониторинга билетов (tickets/).
+
+Синтетика без сети: конфиг собирается кодом на датах Японии-2027,
+источники цен не дёргаются (deeplinks — генерация строк, не HTTP).
+Референсный результат отпуска (7 дней) закреплён здесь же — регрессия
+оптимизатора ловится запуском этого файла.
+
+Запуск: python test_tickets.py  (из route_app/scripts/)
+"""
+import datetime as dt
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from tickets import storage, vacation  # noqa: E402
+from tickets.adapters import Предложение  # noqa: E402
+from tickets.adapters.deeplinks import DeeplinksАдаптер  # noqa: E402
+from tickets.config import Дом, Направление, Окно, ПунктВылета, Конфиг  # noqa: E402
+
+
+def конфиг_японии(tmp=None):
+    """Синтетический конфиг с реальными окнами Японии-2027."""
+    return Конфиг(
+        дом=Дом(город="Минск", iata="MSQ"),
+        направление=Направление(город="Токио", iata="TYO",
+                                аэропорты=["NRT", "HND"]),
+        окно_прилёта=Окно(dt.date(2027, 9, 1), dt.date(2027, 9, 2)),
+        окно_возврата=Окно(dt.date(2027, 9, 10), dt.date(2027, 9, 12)),
+        перелёт_дней=1,
+        вечерний_вылет_возможен=True,
+        отгулы_макс_подряд=1,
+        праздники={},
+        пункты_вылета=[ПунктВылета("MSQ", "Минск", 0, 0),
+                       ПунктВылета("VNO", "Вильнюс", 20, 4)],
+        порог_хорошей_цены_eur=900,
+        источники=["deeplinks"],
+        email={},
+        корень_маршрута=Path(tmp) if tmp else Path("."),
+    )
+
+
+class TestVacation(unittest.TestCase):
+    """Оптимизатор отпуска на референсных окнах Японии-2027."""
+
+    def test_рабочие_дни_без_праздников(self):
+        # пн 06.09 — вс 12.09: пять рабочих дней
+        self.assertEqual(vacation.рабочие_дни(dt.date(2027, 9, 6),
+                                              dt.date(2027, 9, 12), {}), 5)
+
+    def test_рабочие_дни_минус_праздник(self):
+        праздники = {dt.date(2027, 9, 7): "условный"}
+        self.assertEqual(vacation.рабочие_дни(dt.date(2027, 9, 6),
+                                              dt.date(2027, 9, 12), праздники), 4)
+
+    def test_референс_минимум_7_дней(self):
+        """Закреплённый 2026-11-29 результат: меньше 7 дней не бывает."""
+        варианты = vacation.перебрать(конфиг_японии())
+        self.assertTrue(варианты, "варианты должны существовать")
+        self.assertEqual(min(в.дней_отпуска for в in варианты), 7)
+
+    def test_вечерний_вылет_даёт_оптимум(self):
+        """Вылет 01.09 вечером: отпуск считается со 02.09 → 7 дней."""
+        варианты = vacation.перебрать(конфиг_японии())
+        лучший = варианты[0]
+        self.assertEqual(лучший.дней_отпуска, 7)
+        self.assertTrue(лучший.вечерний_вылет)
+
+    def test_поздний_возврат_бонус_не_тратит_отпуск(self):
+        """Возврат 12.09 (вс) при том же отпуске — бонус 2 дня, лучший вариант."""
+        варианты = vacation.перебрать(конфиг_японии())
+        топ = vacation.топ(варианты, сколько=1)[0]
+        self.assertEqual(топ.возврат, dt.date(2027, 9, 12))
+        self.assertEqual(топ.бонусных_дней_в_поездке, 2)
+
+    def test_отгул_у_дневного_вылета(self):
+        """Дневной вылет в рабочий день требует отгул."""
+        варианты = vacation.перебрать(конфиг_японии())
+        дневной = [в for в in варианты if в.вылет == dt.date(2027, 9, 1)
+                   and not в.вечерний_вылет]
+        self.assertTrue(дневной and all(в.отгул_нужен for в in дневной))
+
+
+class TestDeeplinks(unittest.TestCase):
+    """Фолбэк-источник: ссылки без цен, даты по окнам."""
+
+    def test_ссылки_без_цен(self):
+        предложения = DeeplinksАдаптер().собрать(конфиг_японии())
+        self.assertTrue(предложения)
+        self.assertTrue(all(п.цена_eur is None for п in предложения))
+        self.assertTrue(all("aviasales.ru/search/" in п.ссылка
+                            for п in предложения))
+
+    def test_вылет_сдвинут_на_перелёт(self):
+        """Прилёт в окно 01–02.09 → вылет 31.08–01.09."""
+        предложения = DeeplinksАдаптер().собрать(конфиг_японии())
+        вылеты = {п.вылет for п in предложения}
+        self.assertEqual(вылеты, {dt.date(2027, 8, 31), dt.date(2027, 9, 1)})
+
+
+class TestStorage(unittest.TestCase):
+    """История цен: запись, чтение, минимумы."""
+
+    def test_круг_записи(self):
+        с_предложениями = [Предложение(
+            пункт_вылета="MSQ", направление="TYO",
+            вылет=dt.date(2027, 9, 1), возврат=dt.date(2027, 9, 10),
+            цена_eur=650.0, авиакомпания="тест", источник="тест",
+            ссылка="http://example")]
+        with tempfile.TemporaryDirectory() as tmp:
+            storage.добавить(Path(tmp), с_предложениями)
+            история = storage.прочитать(Path(tmp))
+            self.assertEqual(len(история), 1)
+            мины = storage.минимумы(история)
+            self.assertEqual(мины["MSQ"][0], 650.0)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=1)
